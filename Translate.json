@@ -5581,11 +5581,11 @@
     ],
     [
       "This level uses a <cl>custom song</c> that has not been <cg>downloaded</c> yet.",
-      "Este Nivel utiliza una <cl>cancion</c> que aun no se ha <cg>descargado</c>."
+      "Este Nivel utiliza una <cl>canción</c> que aun no se ha <cg>descargado</c>. ¿Quieres jugar sin musica?"
     ],
     [
       "Do you want to play without music?",
-      "Quieres jugar sin musica?"
+      ""
     ],
     [
       "<cy>Download by using the bar below</c>",
