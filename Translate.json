@@ -5581,11 +5581,11 @@
     ],
     [
       "This level uses a <cl>custom song</c> that has not been <cg>downloaded</c> yet.",
-      "Este Nivel utiliza una <cl>canción</c> que aun no se ha <cg>descargado</c>. ¿Quieres jugar sin musica?"
+      "Este Nivel utiliza una <cl>canción</c> que aun no se ha <cg>descargado</c>."
     ],
     [
       "Do you want to play without music?",
-      null
+      "¿Quieres jugar sin musica?"
     ],
     [
       "<cy>Download by using the bar below</c>",
@@ -6189,6 +6189,187 @@
       "<d050>Not like I can stop you.",
       "<d050>No es como si pudiera detenerte."
     ]
+  ],
+  "SpaceDream": [
+    [
+      "Eat. Sleep. Dash. Repeat.", "Come. Duerme. Dash. Repite."
+    ],
+    [
+      "There's Always More, My Friend", "Siempre hay mas, amigo mio"
+    ],
+    [
+      "They told me it was made of cheese", "Me dijeron que estaba hecho de queso"
+    ],
+    [
+      "I'ma buy a diamond ring for you", "Voy a comprarte un anillo de diamantes"
+    ],
+    [
+      "Complete 'Clubstep' in Normal mode (Steam Exclusive Bonus)", "Completa 'Clubstep' en modo Normal (Bonus exclusivo de Steam)"
+    ],
+    [
+      "Completed 'Clubstep' in Normal mode (Steam Exclusive Bonus)", "Completaste 'Clubstep' en modo Normal (Bonus exclusivo de Steam)"
+    ],
+    [
+      "%isec", "%iseg"
+    ],
+    [
+      "minute ago", " minuto atras"
+    ],
+    [
+      "hours ago", " horas atras"
+    ],
+    [
+      "minutes ago", " minutos atras"
+    ],
+    [
+      "day ago", " hace un dia"
+    ],
+    [
+      "hour ago", " hace una hora"
+    ],
+    [
+      "days ago", " dias atras"
+    ],
+    [
+      "year ago", " hace un anio"
+    ],
+    [
+      "month ago", " hace un mes"
+    ],
+    [
+      "years ago", " anios atras"
+    ],
+    [
+      "minute", "minuto"
+    ],
+    [
+      "minutes", "minutos"
+    ],
+    [
+      "hour", "hora"
+    ],
+    [
+      "hours", "horas"
+    ],
+    [
+      "day", "dia"
+    ],
+    [
+      "days", "dias"
+    ],
+    [
+      "month", "mes"
+    ],
+    [
+      "months", "meses"
+    ],
+    [
+      "year", "año"
+    ],
+    [
+      "years", "años"
+    ],
+    [
+      "second", "segundo"
+    ],
+    [
+      "seconds", "segundos"
+    ],
+    [
+      "Cannot use this email", "No se puede usar este correo electronico"
+    ],
+    [
+      "Thank you for registering.", "Gracias por registrarte."
+    ],
+    [
+      "A confirmation email has been sent to your inbox <cy>%s</c>.", "Se envio un correo de confirmacion a tu bandeja de entrada <cy>%s</c>."
+    ],
+    [
+      "Please <cg>activate</c> your account.", "Por favor, <cg>activa</c> tu cuenta."
+    ],
+    [
+      "Minimum 8 characters", "Minimo 8 caracteres"
+    ],
+    [
+      "Too common", "Demasiado comun"
+    ],
+    [
+      "Thank you for logging in.", "Gracias por iniciar sesion."
+    ],
+    [
+      "You have now linked your account:", "Ahora has vinculado tu cuenta:"
+    ],
+    [
+      "Password contains invalid characters", "La contrasena contiene caracteres no validos"
+    ],
+    [
+      "Do you want to <cg>save</c> your account data on the <cl>cloud</c>?", "¿Quieres <cg>guardar</c> los datos de tu cuenta en la <cl>nube</c>?"
+    ],
+    [
+      "<cy>This will overwrite previously saved data.</c>", "<cy>Esto sobrescribira los datos guardados anteriormente.</c>"
+    ],
+    [
+      "Do you want to <cg>download</c> your account data from the <cl>cloud</c>?", "¿Quieres <cg>descargar</c> los datos de tu cuenta desde la <cl>nube</c>?"
+    ],
+    [
+      "<cy>This will merge current data with the saved data.</c>", "<cy>Esto combinara los datos actuales con los datos guardados.</c>"
+    ],
+    [
+      "Create an account to back up", "Crea una cuenta para guardar"
+    ],
+    [
+      "and load your data from the cloud", "y cargar tus datos desde la nube"
+    ],
+    [
+      "Backup failed. Error code: %i", "Respaldo Fallido. Codigo de Error: %i"
+    ],
+    [
+      "Backup failed. Please try again later.", "Respaldo Fallido. Por favor, intenta mas tarde."
+    ],
+    [
+      "Are you sure you want to <cg>unlink</c> from the account <cl>%s</c>?", "¿Seguro que quieres <cg>desvincularte</c> de la cuenta <cl>%s</c>?"
+    ],
+    [
+      "<cy>Unlinking will delete all data from this device.</c>", "<cy>Al desvincular se borraran todos los datos de este dispositivo.</c>"
+    ],
+    [
+      "This will <cr>delete</c> ALL <cl>save data</c>.", "Esto <cr>borrara</c> TODOS los <cl>datos guardados</c>."
+    ],
+    [
+      "Do you want to continue?", "¿Quieres continuar?"
+    ],
+    [
+      "<cy>(You cannot undo this action)</c>", "<cy>(No puedes deshacer esta accion)</c>"
+    ],
+    [
+      "Create an account to backup", "Crea una cuenta para guardar"
+    ],
+    [
+      "and sync your data", "y sincronizar tus datos"
+    ],
+    [
+      "Auto-Save Settings", "Ajustes de Autoguardado"
+    ],
+    [
+      "<cg>Auto-Save:</c> saves your level at a set interval while editing.", "<cg>Autoguardado:</c> guarda tu nivel a intervalos fijos mientras editas."
+    ],
+    [
+      "<cy>Auto-Backup:</c> keeps timestamped copies of your level based on active editing time, so you can go back to an older version. The options button sets how many are kept per level.", "<cy>Autorrespaldo:</c> conserva respaldos con fecha y hora basado el tiempo dentro del editor, para regresar a una version anterior. El boton de opciones define cuantos respaldos se conservan por nivel."
+    ],
+    [
+      "Open Folder", "Abrir Carpeta"
+    ],
+    [
+      "Select Folder", "Seleccionar Carpeta"
+    ],
+    [
+      "Auto-Save", "Autoguardado"
+    ],
+    [
+      "Auto-Backup", "Autorrespaldo"
+    ],
+    [
+      "Interval (min):", "Intervalo (min):"
+    ],
   ]
-
 }
