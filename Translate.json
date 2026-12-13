@@ -1,6 +1,10 @@
 {
   "Layers": [
     [
+      "This level has a <co>high object</c> count and can be <cr>unstable</c> on some devices. This may affect <cg>performance</c>, <cl>load time</c> etc.",
+      "Este nivel tiene un <co>alto conteo de objetos</c> y puede ser <cr>inestable</c> en algunos dispositivos. Esto puede afectar el <cg>rendimiento</c>, <cl>tiempo de carga</c>, entre otros..."
+    ],
+    [
       "Select a special color channel as the target color ID.",
       "Seleccione un canal de color especial como ID de color de destino."
     ],
