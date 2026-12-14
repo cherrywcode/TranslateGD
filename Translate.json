@@ -6416,6 +6416,9 @@
       "Minimum 8 characters", "Minimo 8 caracteres"
     ],
     [
+      "Invalid characters", "Caracteres no validos"
+    ],
+    [
       "Too common", "Demasiado comun"
     ],
     [
@@ -6495,6 +6498,2295 @@
     ],
     [
       "Interval (min):", "Intervalo (min):"
+    ],
+    [
+      "Directory not found", "Directorio no encontrado"
+    ],
+    [
+      "Select Backup Directory", "Seleccionar Directorio de Respaldo"
+    ],
+    [
+      "Backup Directory (missing, using default):", "Directorio de Respaldos (perdido, usando el predeterminado):"
+    ],
+    [
+      "Backup Directory (default):", "Directorio de Respaldos (predeterminado):"
+    ],
+    [
+      "New quests in: 00:00:00", "Nuevas misiones en: 00:00:00"
+    ],
+    [
+      "Clears the saved checkpoint on all platformer levels.", "Borra los checkpoint guardados en todos los niveles de plataformas."
+    ],
+    [
+      "Clear Platformer Saves", "Borrar Guardados de Plataformas"
+    ],
+    [
+      "Stats and best runs are kept.", "Las estadisticas y mejores partidas se conservan."
+    ],
+    [
+      "%i save%s  -  %s", "%i guardado%s  -  %s"
+    ],
+    [
+      "This will clear <cr>all</c> platformer saves, <cy>including favorites</c>.", "Esto borrara <cr>todos</c> los guardados de plataformas, <cy>incluidos los favoritos</c>."
+    ],
+    [
+      "Favorites: %s", "Favoritos: %s"
+    ],
+    [
+      "Clear Favorites", "Borrar Favoritos"
+    ],
+    [
+      "Backup Saves", "Respaldar Guardados"
+    ],
+    [
+      "By default, online backup keeps platformer saves only for <cy>favorite</c> levels.", "Por defecto, el respaldo en linea conserva los guardados de plataformas solo de los niveles <cy>favoritos</c>."
+    ],
+    [
+      "Enable this to exclude those too, so <cr>no</c> platformer saves are backed up.", "Activa esto para excluirlos tambien, de modo que <cr>no</c> se respalde ningun guardado de plataformas."
+    ],
+    [
+      "<cg>Default:</c> Off", "<cg>Por defecto:</c> Desactivado"
+    ],
+    [
+      "No favorite saves", "Sin guardados favoritos"
+    ],
+    [
+      "in backup", "en el respaldo"
+    ],
+    [
+      "This will clear platformer saves on all <cy>non-favorite</c> levels.", "Esto borrara los guardados de plataformas en todos los niveles <cy>no favoritos</c>."
+    ],
+    [
+      "Cleared <cg>%i</c> platformer save%s.", "Se borro <cg>%i</c> guardado%s del plataforma."
+    ],
+    [
+      "Used for Collision and Instant Collision triggers.", "Se usa para los comandos de Colision y Colision instantanea."
+    ],
+    [
+      "Enable <cg>Dynamic Block</c> if you want it to collide with another. Dynamic Blocks check for collisions with other nearby collision blocks.", "Activa <cg>Bloque Dinamico</c> si quieres que colisione con otro. Los bloques dinamicos comprueban colisiones con otros bloques de colision cercanos."
+    ],
+    [
+      "Delete <cg>", "¿Borrar <cg>"
+    ],
+    [
+      "</c> from the server?", "</c> del servidor?"
+    ],
+    [
+      "<cy>(It will no longer be available online)</c>", "<cy>(Ya no estara disponible en linea)</c>"
+    ],
+    [
+      "Reason (optional)", "Motivo (opcional)"
+    ],
+    [
+      "Categories (optional):", "Categorias (opcional):"
+    ],
+    [
+      "3 Hours", "3 Horas"
+    ],
+    [
+      "6 Hours", "6 Horas"
+    ],
+    [
+      "1 Hour", "1 Hora"
+    ],
+    [
+      "3 Months", "3 Meses"
+    ],
+    [
+      "6 Months", "6 Meses"
+    ],
+    [
+      "2 Weeks", "2 Semanas"
+    ],
+    [
+      "1 Month", "1 Mes"
+    ],
+    [
+      "3 Days", "3 Dias"
+    ],
+    [
+      "1 Week", "1 Semana"
+    ],
+    [
+      "12 Hours", "12 Horas"
+    ],
+    [
+      "1 Day", "1 Dia"
+    ],
+    [
+      "%i day%s left", "Restante: %i dia%s"
+    ],
+    [
+      "%i hour%s left", "Restante: %i hora%s"
+    ],
+    [
+      "When the player next tries to comment, upload or message, a popup tells them they are banned, for how long, and the reason typed here. With no reason, the ticked categories are shown instead.", "Cuando el jugador intente comentar, subir o enviar mensajes la proxima vez, un aviso le dira que esta baneado, por cuanto tiempo y el motivo escrito aqui. Sin motivo, se mostraran las categorias marcadas."
+    ],
+    [
+      "The player reads it word for word.", "El jugador lo lee tal cual."
+    ],
+    [
+      "Ban Reason", "Motivo del Baneo"
+    ],
+    [
+      "Confirm Ban", "Confirmar Baneo"
+    ],
+    [
+      "1 Year", "1 Anio"
+    ],
+    [
+      "Comment Ban", "Baneo de Comentarios"
+    ],
+    [
+      "%i min left", "Restante: %i min"
+    ],
+    [
+      "Queue Mute", "Silenciar en Cola"
+    ],
+    [
+      "Trending Ban", "Baneo de Tendencias"
+    ],
+    [
+      "Ban All", "Banear Todo"
+    ],
+    [
+      "Upload Ban", "Baneo de Subidas"
+    ],
+    [
+      "Message Ban", "Baneo de Mensajes"
+    ],
+    [
+      "Apply a <cr>permanent</c> comment ban to <cg>%s</c>?", "¿Aplicar un baneo de comentarios <cr>permanente</c> a <cg>%s</c>?"
+    ],
+    [
+      "Ban <cg>%s</c> from commenting for <cy>%s</c>?", "¿Banear a <cg>%s</c> de comentar por <cy>%s</c>?"
+    ],
+    [
+      "not muted", "no silenciado"
+    ],
+    [
+      "not whitelisted", "no esta en lista blanca"
+    ],
+    [
+      "%i active", "%i activos"
+    ],
+    [
+      "Ban <cg>%s</c> from messages and friend requests for <cy>%s</c>?", "¿Banear a <cg>%s</c> de mensajes y solicitudes de amistad por <cy>%s</c>?"
+    ],
+    [
+      "Lift <cg>all</c> message bans (permanent and temporary) for <cg>%s</c>?", "¿Levantar <cg>todos</c> los baneos de mensajes (permanentes y temporales) de <cg>%s</c>?"
+    ],
+    [
+      "Lift <cg>all</c> level upload bans (permanent and temporary) for <cg>%s</c>?", "¿Levantar <cg>todos</c> los baneos de subida de niveles (permanentes y temporales) de <cg>%s</c>?"
+    ],
+    [
+      "Apply a <cr>permanent</c> message ban to <cg>%s</c>?", "¿Aplicar un baneo de mensajes <cr>permanente</c> a <cg>%s</c>?"
+    ],
+    [
+      "Blocks messages and friend requests.", "Bloquea mensajes y solicitudes de amistad."
+    ],
+    [
+      "Lift <cg>all</c> comment bans (permanent and temporary) for <cg>%s</c>?", "¿Levantar <cg>todos</c> los baneos de comentarios (permanentes y temporales) de <cg>%s</c>?"
+    ],
+    [
+      "Confirm Unban", "Confirmar Desbaneo"
+    ],
+    [
+      "Apply a <cr>permanent</c> level upload ban to <cg>%s</c>?", "¿Aplicar un baneo <cr>permanente</c> de subida de niveles a <cg>%s</c>?"
+    ],
+    [
+      "Ban <cg>%s</c> from uploading levels for <cy>%s</c>?", "¿Banear a <cg>%s</c> de subir niveles por <cy>%s</c>?"
+    ],
+    [
+      "Allow <cg>%s</c> on <cy>Trending</c>?", "¿Permitir a <cg>%s</c> en <cy>Tendencias</c>?"
+    ],
+    [
+      "Only creators with a rated or sent level trend by default.", "Por defecto, solo aparecen en tendencias los creadores con un nivel calificado o enviado."
+    ],
+    [
+      "Confirm Allow", "Confirmar Permiso"
+    ],
+    [
+      "The player is not told. The reason and categories only go to the moderator log.", "Al jugador no se le avisa. El motivo y las categorias solo van al registro de moderacion."
+    ],
+    [
+      "No duration: the ban stays until a moderator allows the account again or RobTop rates one of their levels.", "Sin duracion: el baneo permanece hasta que un moderador vuelva a permitir la cuenta o RobTop califique uno de sus niveles."
+    ],
+    [
+      "Lift the <cy>Trending</c> ban for <cg>%s</c>?", "¿Levantar el baneo de <cy>Tendencias</c> de <cg>%s</c>?"
+    ],
+    [
+      "Lift <cg>all</c> bans (comment, upload and message) for <cg>%s</c>?", "¿Levantar <cg>todos</c> los baneos (comentarios, subidas y mensajes) de <cg>%s</c>?"
+    ],
+    [
+      "Ban <cg>%s</c> from <cy>Trending</c>?", "¿Banear a <cg>%s</c> de <cy>Tendencias</c>?"
+    ],
+    [
+      "Their levels leave the tab now and stay out until allowed again.", "Sus niveles salen de la pestana ahora y quedan fuera hasta que se les permita de nuevo."
+    ],
+    [
+      "Apply <cr>all bans</c> to <cg>%s</c> <cr>permanently</c>?", "¿Aplicar <cr>todos los baneos</c> a <cg>%s</c> de forma <cr>permanente</c>?"
+    ],
+    [
+      "Covers comments, uploads and messages.", "Incluye comentarios, subidas y mensajes."
+    ],
+    [
+      "Apply <cr>all bans</c> to <cg>%s</c> for <cy>%s</c>?", "¿Aplicar <cr>todos los baneos</c> a <cg>%s</c> por <cy>%s</c>?"
+    ],
+    [
+      "Name Lock", "Bloquear Nombre"
+    ],
+    [
+      "Applying upload ban...", "Aplicando baneo de subidas..."
+    ],
+    [
+      "Removing comment ban...", "Quitando baneo de comentarios..."
+    ],
+    [
+      "Confirm Unmute", "Confirmar Quitar Silencio"
+    ],
+    [
+      "Applying comment ban...", "Aplicando baneo de comentarios..."
+    ],
+    [
+      "The player is not told and nothing is blocked. Reports and filter hits still count, the account just stops showing up in the moderation queue for every moderator. The Account Review still opens from the profile page.", "Al jugador no se le avisa y no se bloquea nada. Los reportes y las detecciones del filtro siguen contando; la cuenta solo deja de aparecer en la cola de moderacion para todos los moderadores. La revision de la cuenta se sigue abriendo desde la pagina de perfil."
+    ],
+    [
+      "No duration: the mute stays until a moderator unmutes the account.", "Sin duracion: el silencio permanece hasta que un moderador quite el silencio de la cuenta."
+    ],
+    [
+      "Unmute <cg>%s</c>?", "¿Quitar silencio a <cg>%s</c>?"
+    ],
+    [
+      "They show up in the moderation queue again.", "Volveran a aparecer en la cola de moderacion."
+    ],
+    [
+      "Mute <cg>%s</c> in the <cy>moderation queue</c>?", "¿Silenciar a <cg>%s</c> en la <cy>cola de moderacion</c>?"
+    ],
+    [
+      "Reports still count, the account just gets no queue row.", "Los reportes siguen contando; la cuenta solo no tiene fila en la cola."
+    ],
+    [
+      "Confirm Mute", "Confirmar silencio"
+    ],
+    [
+      "Allowing trending...", "Permitiendo tendencias..."
+    ],
+    [
+      "Locking username...", "Bloqueando nombre de usuario..."
+    ],
+    [
+      "Removing all bans...", "Quitando todos los baneos..."
+    ],
+    [
+      "Applying trending ban...", "Aplicando baneo de tendencias..."
+    ],
+    [
+      "Removing message ban...", "Quitando baneo de mensajes..."
+    ],
+    [
+      "Applying all bans...", "Aplicando todos los baneos..."
+    ],
+    [
+      "Removing upload ban...", "Quitando baneo de subidas..."
+    ],
+    [
+      "Applying message ban...", "Aplicando baneo de mensajes..."
+    ],
+    [
+      "Upload ban applied.", "Baneo de subidas aplicado."
+    ],
+    [
+      "Upload ban removed.", "Baneo de subidas quitado."
+    ],
+    [
+      "Comment ban applied.", "Baneo de comentarios aplicado."
+    ],
+    [
+      "Comment ban removed.", "Baneo de comentarios quitado."
+    ],
+    [
+      "Unlocking username...", "Desbloqueando nombre de usuario..."
+    ],
+    [
+      "Username locked.", "Nombre de usuario bloqueado."
+    ],
+    [
+      "Username unlocked.", "Nombre de usuario desbloqueado."
+    ],
+    [
+      "Trending ban applied.", "Baneo de tendencias aplicado."
+    ],
+    [
+      "Trending allowed.", "Tendencias permitidas."
+    ],
+    [
+      "All bans applied.", "Todos los baneos aplicados."
+    ],
+    [
+      "All bans removed.", "Todos los baneos quitados."
+    ],
+    [
+      "Message ban applied.", "Baneo de mensajes aplicado."
+    ],
+    [
+      "Message ban removed.", "Baneo de mensajes quitado."
+    ],
+    [
+      "Muted from the queue.", "Silenciado en la cola."
+    ],
+    [
+      "Phrase list", "Lista de frases"
+    ],
+    [
+      "Comment Unban", "Desbaneo de Comentarios"
+    ],
+    [
+      "Content Removed", "Contenido Removido"
+    ],
+    [
+      "Penalty Applied", "Penalizacion Aplicada"
+    ],
+    [
+      "AD SPAM", "SPAM PUBLICITARIO"
+    ],
+    [
+      "Nothing Needed", "No se Necesita Nada"
+    ],
+    [
+      "Trending Allow", "Permiso de Tendencias"
+    ],
+    [
+      "Upload Unban", "Desbaneo de Subidas"
+    ],
+    [
+      "Delete Posts", "Borrar Publicaciones"
+    ],
+    [
+      "Delete Comments", "Borrar Comentarios"
+    ],
+    [
+      "Queue Unmute", "Quitar Silencio en Cola"
+    ],
+    [
+      "Name Unlock", "Desbloqueo de Nombre"
+    ],
+    [
+      "Delete Message", "Borrar Mensaje"
+    ],
+    [
+      "Delete Sound Pack", "Borrar Paquete de Sonidos"
+    ],
+    [
+      "Delete List", "Borrar Lista"
+    ],
+    [
+      "Delete Level", "Borrar Nivel"
+    ],
+    [
+      "Thread Unlock (Member)", "Desbloqueo de Hilo (Miembro)"
+    ],
+    [
+      "Thread Unlock (Owner)", "Desbloqueo de Hilo (Propietario)"
+    ],
+    [
+      "Thread Lock (Owner)", "Bloqueo de Hilo (Propietario)"
+    ],
+    [
+      "Thread Lock (Member)", "Bloqueo de Hilo (Miembro)"
+    ],
+    [
+      "All Bans Lifted", "Todos los Baneos Levantados"
+    ],
+    [
+      "All Bans Applied", "Todos los Baneos Aplicados"
+    ],
+    [
+      "Message Unban", "Desbaneo de Mensajes"
+    ],
+    [
+      "Reports Dismissed", "Reportes Descartados"
+    ],
+    [
+      "%i Day%s", "%i Dia%s"
+    ],
+    [
+      "%i Hour%s", "%i Hora%s"
+    ],
+    [
+      "Case Actioned", "Caso Sancionado"
+    ],
+    [
+      "Case Dismissed", "Caso Descartado"
+    ],
+    [
+      "Case Closed", "Caso Cerrado"
+    ],
+    [
+      "Case note (optional)", "Nota del caso (opcional)"
+    ],
+    [
+      "score %i", "puntaje %i"
+    ],
+    [
+      "%i Min", "%i Min"
+    ],
+    [
+      "%i removed", "%i removidos"
+    ],
+    [
+      "Accounts get points from blocked text (1 each, last 7 days)", "Las cuentas obtienen puntos por texto bloqueado (1 cada uno, ultimos 7 dias)"
+    ],
+    [
+      "and player reports (3 each). When the points reach a threshold", "y por reportes de jugadores (3 cada uno). Cuando los puntos alcanzan un umbral"
+    ],
+    [
+      "a case opens and the account is added to the Moderation Queue.", "se abre un caso y la cuenta se agrega a la Cola de moderacion."
+    ],
+    [
+      "<cg>Reported</c> shows player reports. <cg>Filter</c> shows text caught by the filter:", "<cg>Reportado</c> muestra los reportes de jugadores. <cg>Filtro</c> muestra el texto detectado por el filtro:"
+    ],
+    [
+      "Blocked text was never sent, Censored text was sent with words starred.", "El texto bloqueado nunca se envio; el texto censurado se envio con las palabras tachadas con asteriscos."
+    ],
+    [
+      "Dim rows were already reviewed.", "Las filas atenuadas ya fueron revisadas."
+    ],
+    [
+      "<cg>History</c> shows all moderator actions on this account.", "<cg>Historial</c> muestra todas las acciones de moderadores en esta cuenta."
+    ],
+    [
+      "Bans and deletes do not close the case. Press <cg>Clear</c> when you are finished.", "Los baneos y borrados no cierran el caso. Pulsa <cg>Limpiar</c> cuando termines."
+    ],
+    [
+      "This clears the reports, closes the case and logs the result.", "Esto borra los reportes, cierra el caso y registra el resultado."
+    ],
+    [
+      "Account Review", "Revision de cuenta"
+    ],
+    [
+      "Viewed by %s %s ago", "Visto por %s hace %s"
+    ],
+    [
+      "The account card failed to load. Close and reopen.", "No se pudo cargar la ficha de la cuenta. Cierra y vuelve a abrir."
+    ],
+    [
+      "Un-reviewed", "Sin revisar"
+    ],
+    [
+      "not reviewed yet", "aun sin revisar"
+    ],
+    [
+      "No case", "Sin caso"
+    ],
+    [
+      "- since", "- desde"
+    ],
+    [
+      "- score %i", "- puntos %i"
+    ],
+    [
+      "No reports", "Sin reportes"
+    ],
+    [
+      "- reported directly x%i", "- reportado directamente x%i"
+    ],
+    [
+      "- top:", "- principales:"
+    ],
+    [
+      "+%i anonymous", "+%i anonimos"
+    ],
+    [
+      "Blocked by %i user%s this week", "Bloqueo de %i usuario%s esta semana"
+    ],
+    [
+      "Blocked by %i user%s in 30 days", "Bloqueo de %i usuario%s por 30 dias"
+    ],
+    [
+      "Queue muted", "Cola silenciada"
+    ],
+    [
+      "name change", "cambio de nombre"
+    ],
+    [
+      "No reported content.", "Sin contenido reportado."
+    ],
+    [
+      "Nothing reported of this type.", "No hay nada reportado de este tipo."
+    ],
+    [
+      "Notes %i", "Notas %i"
+    ],
+    [
+      "Filter %i", "Filtro %i"
+    ],
+    [
+      "History %i", "Historial %i"
+    ],
+    [
+      "No moderator actions yet", "Aun no hay acciones de moderadores"
+    ],
+    [
+      "Reported %i", "Reportado %i"
+    ],
+    [
+      "Failed to load history.", "No se pudo cargar el historial."
+    ],
+    [
+      "Failed to load the filter log.", "No se pudo cargar el registro del filtro."
+    ],
+    [
+      "No moderator actions yet.", "Aun no hay acciones de moderadores."
+    ],
+    [
+      "Nothing new since the last review.", "Nada nuevo desde la ultima revision."
+    ],
+    [
+      "The filter has not caught anything.", "El filtro no ha detectado nada."
+    ],
+    [
+      "Nothing on this page.", "No hay nada en esta pagina."
+    ],
+    [
+      "Failed to load reports.", "No se pudieron cargar los reportes."
+    ],
+    [
+      "%s by %s", "%s por %s"
+    ],
+    [
+      "ago</c>", "atras</c>"
+    ],
+    [
+      "Reported from the profile page, no content attached. Clear removes these.", "Reportado desde la pagina de perfil, sin contenido adjunto. Limpiar los elimina."
+    ],
+    [
+      "content deleted", "contenido borrado"
+    ],
+    [
+      "Delete Selected (%i)", "Borrar Seleccionados (%i)"
+    ],
+    [
+      "Delete All Comments", "Borrar Todos los Comentarios"
+    ],
+    [
+      "Dismiss Reports (%i)", "Descartar Reportes (%i)"
+    ],
+    [
+      "Delete Content (%i of %i)", "Borrar Contenido (%i de %i)"
+    ],
+    [
+      "Delete Content", "Borrar Contenido"
+    ],
+    [
+      "Still loading", "Aun Cargando"
+    ],
+    [
+      "Delete <cy>%i</c> selected %s%s by <cg>%s</c>?", "¿Borrar <cy>%i</c> seleccionados (%s%s) de <cg>%s</c>?"
+    ],
+    [
+      "The text is removed from the server. Cannot be undone.", "El texto se eliminara del servidor. No se puede deshacer."
+    ],
+    [
+      "<cy>%i</c> selected on this page.", "<cy>%i</c> seleccionados en esta pagina."
+    ],
+    [
+      "Everything by <cg>%s</c>.", "Todo lo de <cg>%s</c>."
+    ],
+    [
+      "Tick rows on Reported or Filter to pick single items.", "Marca filas en Reportado o Filtro para elegir elementos individuales."
+    ],
+    [
+      "Delete All Posts", "Borrar Todas las Publicaciones"
+    ],
+    [
+      "Dismiss keeps the text, Delete removes it.", "Descartar conserva el texto, Borrar lo elimina."
+    ],
+    [
+      "All options clear the reports and close the case.", "Todas las opciones borran los reportes y cierran el caso."
+    ],
+    [
+      "Your choice only sets the label shown in <cg>History</c>.", "Tu eleccion solo define la etiqueta que se muestra en <cg>Historial</c>."
+    ],
+    [
+      "<cg>Nothing Needed</c>: No violation found.", "<cg>No se Necesita Nada</c>: No se encontro Ninguna Infraccion."
+    ],
+    [
+      "<cg>Content Removed</c>: Content removed, no account penalty.", "<cg>Contenido Removido</c>: Contenido removido, sin penalizacion a la cuenta."
+    ],
+    [
+      "<cg>Penalty Applied</c>: Account banned or restricted.", "<cg>Penalizacion Aplicada</c>: Cuenta baneada o restringida."
+    ],
+    [
+      "Pick this even if content was also removed.", "Elige esto incluso si tambien se removio contenido."
+    ],
+    [
+      "Only the highest action taken is shown.", "Solo se muestra la accion mas alta tomada."
+    ],
+    [
+      "Dismiss the reports on <cy>%i</c> selected item%s by <cg>%s</c>?", "¿Descartar los reportes de <cy>%i</c> elemento%s seleccionado(s) de <cg>%s</c>?"
+    ],
+    [
+      "The reports are removed, the content stays. Cannot be undone.", "Los reportes se eliminan, el contenido se queda. No se puede deshacer."
+    ],
+    [
+      "Close the case on <cg>%s</c>?", "¿Cerrar el caso de <cg>%s</c>?"
+    ],
+    [
+      "Every pick %s. What happened?", "Cada opcion %s. ¿Que paso?"
+    ],
+    [
+      "Clears the reports and the case. What happened?", "Borra los reportes y el caso. ¿Que paso?"
+    ],
+    [
+      "and the <cr>case</c>", "y el <cr>caso</c>"
+    ],
+    [
+      "Nothing to clear, this just logs the review.", "No hay nada que borrar, esto solo registra la revision."
+    ],
+    [
+      "closes the <cr>case</c>", "cierra el <cr>caso</c>"
+    ],
+    [
+      "Dismiss failed", "Error al descartar"
+    ],
+    [
+      "Delete this <cy>%s</c> by <cg>%s</c>? Cannot be undone.", "¿Borrar este <cy>%s</c> de <cg>%s</c>? No se puede deshacer."
+    ],
+    [
+      "Delete <cr>all</c> level, list and SFX comments from <cg>%s</c>?", "¿Borrar <cr>todos</c> los comentarios de niveles, listas y SFX de <cg>%s</c>?"
+    ],
+    [
+      "Profile posts stay. Cannot be undone.", "Las publicaciones del perfil se quedan. No se puede deshacer."
+    ],
+    [
+      "Delete <cr>all</c> profile posts from <cg>%s</c>?", "¿Borrar <cr>todas</c> las publicaciones de perfil de <cg>%s</c>?"
+    ],
+    [
+      "Level comments stay. Cannot be undone.", "Los comentarios de niveles se quedan. No se puede deshacer."
+    ],
+    [
+      "Dismiss Reports", "Descartar reportes"
+    ],
+    [
+      "Delete failed", "Error al borrar"
+    ],
+    [
+      "Still deleting", "Aun borrando"
+    ],
+    [
+      "Deleted 1 comment", "Se borro 1 comentario"
+    ],
+    [
+      "Deleted 1 item", "Se borro 1 elemento"
+    ],
+    [
+      "Clear failed", "Error al limpiar"
+    ],
+    [
+      "Case closed", "Caso cerrado"
+    ],
+    [
+      "Already closed", "Ya esta cerrado"
+    ],
+    [
+      "Deleted <cg>%i</c> item%s.", "Se borraron <cg>%i</c> elemento%s."
+    ],
+    [
+      "Case closed,", "Caso cerrado,"
+    ],
+    [
+      "Deleting comments...", "Borrando comentarios..."
+    ],
+    [
+      "Deleting posts...", "Borrando publicaciones..."
+    ],
+    [
+      "Level Audio", "Audio del nivel"
+    ],
+    [
+      "Downloads all songs and SFX used in this level.", "Descarga todas las canciones y SFX usados en este nivel."
+    ],
+    [
+      "<cy>Size</c> is total audio vs the <cy>upload limit</c>. <cr>Red</c> means the level cannot be uploaded.", "<cy>Tamano</c> es el audio total contra el <cy>limite de subida</c>. <cr>Rojo</c> significa que el nivel no se puede subir."
+    ],
+    [
+      "Inappropriate Content", "Contenido Inapropiado"
+    ],
+    [
+      "Harassment / Hate", "Acoso / Odio"
+    ],
+    [
+      "Stolen / Reupload", "Robado / Resubido"
+    ],
+    [
+      "Threats / Danger", "Amenazas / Peligro"
+    ],
+    [
+      "Cheating / Hacking", "Trampas / Hackeo"
+    ],
+    [
+      "Spam / Trolling", "Spam / Troleo"
+    ],
+    [
+      "Scam / Phishing", "Estafa / Phishing"
+    ],
+    [
+      "Group Name", "Nombre del Grupo"
+    ],
+    [
+      "List Name", "Nombre de la Lista"
+    ],
+    [
+      "Pack Name", "Nombre del Paquete"
+    ],
+    [
+      "Select one or more reasons:", "Selecciona uno o mas motivos:"
+    ],
+    [
+      "Please select at least one reason.", "Por favor, selecciona al menos un motivo."
+    ],
+    [
+      "User Search", "Busqueda de Usuarios"
+    ],
+    [
+      "Mod Room", "Sala de Moderacion"
+    ],
+    [
+      "Group Desc", "Desc del Grupo"
+    ],
+    [
+      "by <cg>", "por <cg>"
+    ],
+    [
+      "friend request", "solicitud de amistad"
+    ],
+    [
+      "Report received", "Reporte recibido"
+    ],
+    [
+      "Report %s for:%s", "Reportar a %s por:%s"
+    ],
+    [
+      "False reports may result in action against your own account.", "Los reportes falsos pueden resultar en sanciones contra tu propia cuenta."
+    ],
+    [
+      "Confirm Report", "Confirmar Reporte"
+    ],
+    [
+      "Move to Folder", "Mover a Carpeta"
+    ],
+    [
+      "Share with Level", "Compartir con el Nivel"
+    ],
+    [
+      "Add to Folder", "Agregar a Carpeta"
+    ],
+    [
+      "Saved with this level: %i/%i entries", "Guardado con este nivel: %i/%i entradas"
+    ],
+    [
+      "Names hidden (Editor Options)", "Nombres ocultos (Opciones del Editor)"
+    ],
+    [
+      "New Folder", "Nueva Carpeta"
+    ],
+    [
+      "Folder Name", "Nombre de la Carpeta"
+    ],
+    [
+      "Moderation Queue", "Cola de Moderacion"
+    ],
+    [
+      "No open reports or flagged accounts.", "No hay reportes abiertos ni cuentas marcadas."
+    ],
+    [
+      "Failed to load the queue.", "No se pudo cargar la cola."
+    ],
+    [
+      "No open reports.", "No hay reportes abiertos."
+    ],
+    [
+      "Nothing flagged.", "Nada marcado."
+    ],
+    [
+      "Accounts that need a look, highest <cy>pts</c> first. Points come from blocked text and player reports.", "Cuentas que requieren revision, primero las de mas <cy>puntos</c>. Los puntos vienen de textos bloqueados y de reportes de jugadores."
+    ],
+    [
+      "<cg>Review</c> opens the account with everything reported and the actions. Bans and deletes do not close a case. Press <cg>Clear</c> in the review when you are finished.", "<cg>Revision</c> abre la cuenta con todo lo reportado y sus acciones. Los baneos y borrados no cierran un caso. Pulsa <cg>Limpiar</c> en la revision cuando termines."
+    ],
+    [
+      "Viewed by shows who opened the case in the last hour. It is a hint, not a lock.", "Visto por muestra quien abrio el caso en la ultima hora. Es una pista, no un bloqueo."
+    ],
+    [
+      "reported directly x%i", "reportado directamente x%i"
+    ],
+    [
+      "no reports", "sin reportes"
+    ],
+    [
+      "%i item%s", "%i elemento%s"
+    ],
+    [
+      "top:", "principales:"
+    ],
+    [
+      "%i reporter%s", "%i denunciante%s"
+    ],
+    [
+      "%i pts", "%i pts"
+    ],
+    [
+      "Auto-Backups", "Autorrespaldos"
+    ],
+    [
+      "Could not read this backup.", "No se pudo leer este respaldo."
+    ],
+    [
+      "No backups yet", "Aun no hay respaldos"
+    ],
+    [
+      "No matching backups", "No hay respaldos que coincidan"
+    ],
+    [
+      "Search backups...", "Buscar respaldos..."
+    ],
+    [
+      "%i backup%s, %s", "%i respaldo%s, %s"
+    ],
+    [
+      "Delete Backups", "Borrar Respaldos"
+    ],
+    [
+      "Delete Backup", "Borrar Respaldo"
+    ],
+    [
+      "Delete <cy>%i</c> selected backup%s (%s)?", "¿Borrar <cy>%i</c> respaldo%s seleccionado(s) (%s)?"
+    ],
+    [
+      "<cy>This cannot be undone.</c>", "<cy>Esto no se puede deshacer.</c>"
+    ],
+    [
+      "</c> from", "</c> de"
+    ],
+    [
+      "Delete the backup <cy>", "¿Borrar el respaldo <cy>"
+    ],
+    [
+      "Nothing to prune", "Nada que depurar"
+    ],
+    [
+      "Delete <cy>%i</c> old backup%s?", "¿Borrar <cy>%i</c> respaldo%s antiguo(s)?"
+    ],
+    [
+      "<cy>Keeps the newest %i for each level.</c>", "<cy>Conserva los %i mas recientes de cada nivel.</c>"
+    ],
+    [
+      "Prune Now", "Depurar Ahora"
+    ],
+    [
+      "Delete All", "Borrar Todo"
+    ],
+    [
+      "<cy>Max per level:</c> number of backups kept for each level. When the limit is reached, the oldest is deleted when a new backup is created. 0 = unlimited.", "<cy>Maximo por nivel:</c> cantidad de respaldos que se conservan por nivel. Al llegar al limite, se borra el mas antiguo cuando se crea un respaldo nuevo. 0 = ilimitado."
+    ],
+    [
+      "<cg>Prune Now:</c> applies the current limit immediately.", "<cg>Depurar ahora:</c> aplica el limite actual de inmediato."
+    ],
+    [
+      "<cr>Delete All:</c> deletes all backups.", "<cr>Borrar todo:</c> borra todos los respaldos."
+    ],
+    [
+      "Max per level (0 = unlimited):", "Maximo por nivel (0 = ilimitado):"
+    ],
+    [
+      "Auto-Backup Options", "Opciones de Autorrespaldo"
+    ],
+    [
+      "Delete all <cy>%i</c> backup%s (%s)?", "¿Borrar todos los <cy>%i</c> respaldo%s (%s)?"
+    ],
+    [
+      "Removed %i backup%s", "Se removieron %i respaldo%s"
+    ],
+    [
+      "Prune Backups", "Depurar Respaldos"
+    ],
+    [
+      "No backups", "Sin Respaldos"
+    ],
+    [
+      "Search name or title", "Buscar nombre o titulo"
+    ],
+    [
+      "Messaging Rules", "Reglas de Mensajeria"
+    ],
+    [
+      "1. <cr>Do not</c> harass, threaten, or bully other players.", "1. <cr>No</c> acoses, amenaces ni intimides a otros jugadores."
+    ],
+    [
+      "2. <cr>Do not</c> share personal info such as your address, passwords, or contact details.", "2. <cr>No</c> compartas informacion personal como tu direccion, contrasenas o datos de contacto."
+    ],
+    [
+      "3. <cr>Do not</c> spam, scam, or send inappropriate content.", "3. <cr>No</c> hagas spam, estafas ni envies contenido inapropiado."
+    ],
+    [
+      "4. <cr>Do not</c> try to bypass filters or safety systems.", "4. <cr>No</c> intentes evadir los filtros ni los sistemas de seguridad."
+    ],
+    [
+      "<cy>Messages are filtered automatically and may be reviewed when reported or flagged for safety.</c>", "<cy>Los mensajes se filtran automaticamente y pueden revisarse cuando se reportan o se marcan por seguridad.</c>"
+    ],
+    [
+      "<cl>Report or Block users who break these rules.</c>", "<cl>Reporta o bloquea a los usuarios que incumplan estas reglas.</c>"
+    ],
+    [
+      "Conversation deleted", "Conversacion borrada"
+    ],
+    [
+      "Marked as read", "Marcado como leido"
+    ],
+    [
+      "Delete <cy>%i</c> conversations?", "¿Borrar <cy>%i</c> conversaciones?"
+    ],
+    [
+      "Delete this conversation?", "¿Borrar esta conversacion?"
+    ],
+    [
+      "<cy>%i group chat%s you were removed from will disappear from your inbox. You will no longer be able to read or report them.</c>", "<cy>%i chat%s grupal de los que se te removieron y desapareceran de tu bandeja. Ya no podras leerlos ni reportarlos.</c>"
+    ],
+    [
+      "<cy>You will leave %i group chat%s. You can only rejoin if you are invited back.</c>", "<cy>Saldras de %i chat%s. Solo podras volver a entrar si te invitan de nuevo.</c>"
+    ],
+    [
+      "<cl>%i pending request%s will be cancelled.</c>", "<cl>%i Solicitudes pendientes de cancelacion</c>"
+    ],
+    [
+      "<cl>%i DM%s will be cleared. Your message history will be permanently deleted.</c>", "<cl>%i Chats que se vaciaran. Tu historial de mensajes se borrara de forma permanente.</c>"
+    ],
+    [
+      "No messages yet", "Aun no hay mensajes"
+    ],
+    [
+      "Old messages are in Legacy", "Los mensajes antiguos estan en Antiguo"
+    ],
+    [
+      "Press New to start one", "Pulsa Nuevo para iniciar uno"
+    ],
+    [
+      "Already up to date", "Ya esta actualizado"
+    ],
+    [
+      "Filter limit reached", "Limite de filtro alcanzado"
+    ],
+    [
+      "Update failed", "Error al actualizar"
+    ],
+    [
+      "Remove failed", "Error al remover"
+    ],
+    [
+      "Leave failed", "Error al salir"
+    ],
+    [
+      "Conversations deleted", "Conversaciones borradas"
+    ],
+    [
+      "Nothing found", "No se encontro nada"
+    ],
+    [
+      "You have a <cg>pending request</c>", "Tienes una <cg>solicitud pendiente</c>"
+    ],
+    [
+      "Check the Invites button", "Revisa el boton de Invitaciones"
+    ],
+    [
+      "Moderator view.", "Vista de moderador."
+    ],
+    [
+      "Locked. Moderator view.", "Bloqueado. Vista de moderador."
+    ],
+    [
+      "Reply to Accept", "Responde para aceptar"
+    ],
+    [
+      "Request Pending", "Solicitud pendiente"
+    ],
+    [
+      "Request Needed", "Solicitud necesaria"
+    ],
+    [
+      "Conversation Locked", "Conversacion bloqueada"
+    ],
+    [
+      "Moderator View", "Vista de moderador"
+    ],
+    [
+      "Message request pending.", "Solicitud de mensaje pendiente."
+    ],
+    [
+      "You can't message this user.", "No puedes enviar mensajes a este usuario."
+    ],
+    [
+      "%s has messages turned off.", "%s tiene los mensajes desactivados."
+    ],
+    [
+      "%s only accepts messages from friends.", "%s solo acepta mensajes de amigos."
+    ],
+    [
+      "This conversation has been locked.", "Esta conversacion ha sido bloqueada."
+    ],
+    [
+      "You were removed from this group chat.", "Te removieron de este chat grupal."
+    ],
+    [
+      "Messages between you and this user are blocked.", "Los mensajes entre tu y este usuario estan bloqueados."
+    ],
+    [
+      "This user has turned messages off.", "Este usuario ha desactivado los mensajes."
+    ],
+    [
+      "You can read the conversation but not reply.", "Puedes leer la conversacion pero no responder."
+    ],
+    [
+      "This user only accepts messages from friends.", "Este usuario solo acepta mensajes de amigos."
+    ],
+    [
+      "Send a friend request to message them.", "Envia una solicitud de amistad para escribirle."
+    ],
+    [
+      "A moderator locked this conversation.", "Un moderador bloqueo esta conversacion."
+    ],
+    [
+      "It can still be read, but no new messages can be sent.", "Todavia se puede leer, pero no se pueden enviar mensajes nuevos."
+    ],
+    [
+      "The owner removed you from this group chat.", "El propietario te removio de este chat grupal."
+    ],
+    [
+      "You can still read messages sent before you were removed.", "Aun puedes leer los mensajes enviados antes de que te removieran."
+    ],
+    [
+      "You cannot see new messages or send messages.", "No puedes ver mensajes nuevos ni enviar mensajes."
+    ],
+    [
+      "<cy>You can remove the group chat from the options menu when you are done.</c>", "<cy>Puedes quitar el chat grupal desde el menu de opciones cuando termines.</c>"
+    ],
+    [
+      "You are reading this conversation as a moderator.", "Estas leyendo esta conversacion como moderador."
+    ],
+    [
+      "Participants cannot see this and nothing is marked read.", "Los participantes no pueden ver esto y nada se marca como leido."
+    ],
+    [
+      "Messages Off", "Mensajes desactivados"
+    ],
+    [
+      "Friends Only", "Solo amigos"
+    ],
+    [
+      "Search failed", "Error en la busqueda"
+    ],
+    [
+      "No results", "Sin resultados"
+    ],
+    [
+      "%i%s result%s for \"%s\"", "%i%s resultado%s para \"%s\""
+    ],
+    [
+      "Your message was sent as a request.", "Tu mensaje se envio como solicitud."
+    ],
+    [
+      "You can write again once they reply.", "Podras escribir de nuevo cuando respondan."
+    ],
+    [
+      "Message is too long.", "El mensaje es demasiado largo."
+    ],
+    [
+      "Action failed", "Error en la accion"
+    ],
+    [
+      "Conversation unmuted", "Silencio de conversacion quitado"
+    ],
+    [
+      "Conversation muted", "Conversacion silenciada"
+    ],
+    [
+      "Message deleted", "Mensaje borrado"
+    ],
+    [
+      "Message too long", "Mensaje demasiado largo"
+    ],
+    [
+      "%s made %s the owner", "%s hizo propietario a %s"
+    ],
+    [
+      "%s kicked %s", "%s expulso a %s"
+    ],
+    [
+      "%s left the group chat", "%s salio del chat grupal"
+    ],
+    [
+      "%s joined", "%s se unio"
+    ],
+    [
+      "%s added %s", "%s agrego a %s"
+    ],
+    [
+      "Failed to load messages.", "No se pudieron cargar los mensajes."
+    ],
+    [
+      "Send failed", "Error al enviar"
+    ],
+    [
+      "Message request sent", "Solicitud de mensaje enviada"
+    ],
+    [
+      "%s closed this conversation", "%s cerro esta conversacion"
+    ],
+    [
+      "%s started this conversation as %s", "%s inicio esta conversacion como %s"
+    ],
+    [
+      "an Advisor", "un Asesor"
+    ],
+    [
+      "a Moderator", "un Moderador"
+    ],
+    [
+      "%s renamed the group chat", "%s renombro el chat grupal"
+    ],
+    [
+      "%s updated the description", "%s actualizo la descripcion"
+    ],
+    [
+      "%s invited %s", "%s invito a %s"
+    ],
+    [
+      "%s is now the owner", "%s ahora es el propietario"
+    ],
+    [
+      "Load newer", "Cargar mas recientes"
+    ],
+    [
+      "Load earlier", "Cargar anteriores"
+    ],
+    [
+      "More results", "Mas resultados"
+    ],
+    [
+      "This conversation was closed", "Esta conversacion fue cerrada"
+    ],
+    [
+      "Level %lli", "Nivel %lli"
+    ],
+    [
+      "List %lli", "Lista %lli"
+    ],
+    [
+      "%i member%s", "%i miembro%s"
+    ],
+    [
+      "Users without a <cg>checkbox</c> are not your <cg>friend</c>, or have turned off messages or invites in their <cy>Account Settings</c>.", "Los usuarios sin <cg>casilla</c> no son tus <cg>amigos</c>, o han desactivado los mensajes o las invitaciones en sus <cy>Ajustes de cuenta</c>."
+    ],
+    [
+      "<cy>Advisors</c> and <cy>Moderators</c> open to all take message requests from anyone.", "Los <cy>Asesores</c> y <cy>Moderadores</c> estan obligados a recibir los mensajes de todos."
+    ],
+    [
+      "Select Users", "Seleccionar Usuarios"
+    ],
+    [
+      "Level not found", "Nivel no encontrado"
+    ],
+    [
+      "List not found", "Lista no encontrada"
+    ],
+    [
+      "Delete this message for <cr>everyone</c>?", "¿Borrar este mensaje para <cr>todos</c>?"
+    ],
+    [
+      "No friends match", "Ningun amigo coincide"
+    ],
+    [
+      "Tap search to check all users", "Toca buscar para revisar a todos los usuarios"
+    ],
+    [
+      "No friends yet. Use the search to find users.", "Aun no tienes amigos. Usa la busqueda para encontrar usuarios."
+    ],
+    [
+      "No users found", "No se encontraron usuarios"
+    ],
+    [
+      "No users selected", "Ningun usuario seleccionado"
+    ],
+    [
+      "Pick a level or type an <cy>ID</c>.", "Elige un nivel o escribe una <cy>ID</c>."
+    ],
+    [
+      "You can also type links directly: <cg>l_123</c> for a level, <cg>li_123</c> for a list.", "Tambien puedes escribir enlaces directamente: <cg>l_123</c> para un nivel, <cg>li_123</c> para una lista."
+    ],
+    [
+      "Use ID", "Usar ID"
+    ],
+    [
+      "Showing your online levels", "Mostrando tus niveles en linea"
+    ],
+    [
+      "Search saved", "Busqueda guardada"
+    ],
+    [
+      "Showing your online lists", "Mostrando tus listas en linea"
+    ],
+    [
+      "Share List", "Compartir Lista"
+    ],
+    [
+      "Use ID %s", "Usar ID %s"
+    ],
+    [
+      "No favorite levels", "Sin niveles favoritos"
+    ],
+    [
+      "No saved levels", "Sin niveles guardados"
+    ],
+    [
+      "No saved lists", "Sin listas guardadas"
+    ],
+    [
+      "No levels found", "No se encontraron niveles"
+    ],
+    [
+      "No lists found", "No se encontraron listas"
+    ],
+    [
+      "No online levels", "Sin niveles en linea"
+    ],
+    [
+      "No online lists", "Sin listas en linea"
+    ],
+    [
+      "Take back the invite for <cy>%s</c>?", "¿Retirar la invitacion de <cy>%s</c>?"
+    ],
+    [
+      "Take Back", "Retirar"
+    ],
+    [
+      "Failed to load members", "No se pudieron cargar los miembros"
+    ],
+    [
+      "Adds: Anyone", "Agregar: Cualquiera"
+    ],
+    [
+      "Adds: Owner Only", "Agregar: Solo el propietario"
+    ],
+    [
+      "Add Member", "Agregar Miembro"
+    ],
+    [
+      "Member limit reached", "Limite de miembros alcanzado"
+    ],
+    [
+      "Transfer Ownership", "Transferir Propiedad"
+    ],
+    [
+      "Make <cy>%s</c> the owner of this group chat?", "¿Hacer a <cy>%s</c> propietario de este chat grupal?"
+    ],
+    [
+      "<cy>Only the owner can kick members.</c>", "<cy>Solo el propietario puede expulsar miembros.</c>"
+    ],
+    [
+      "Kick Member", "Expulsar Miembro"
+    ],
+    [
+      "Kick <cy>%s</c> from this group chat?", "¿Expulsar a <cy>%s</c> de este chat grupal?"
+    ],
+    [
+      "Cancel Invite", "Cancelar Invitacion"
+    ],
+    [
+      "Member removed", "Miembro Removido"
+    ],
+    [
+      "Add Members", "Agregar Miembros"
+    ],
+    [
+      "Invited users join when they accept.", "Los usuarios invitados se unen cuando aceptan."
+    ],
+    [
+      "<cr>Unavailable:</c>", "<cr>No disponible:</c>"
+    ],
+    [
+      "<cy>Invited:</c>", "<cy>Invitados:</c>"
+    ],
+    [
+      "<cg>Added:</c>", "<cg>Agregados:</c>"
+    ],
+    [
+      "%i members added", "%i miembros agregados"
+    ],
+    [
+      "Member added", "Miembro agregado"
+    ],
+    [
+      "Select user", "Seleccionar usuario"
+    ],
+    [
+      "To: %s", "Para: %s"
+    ],
+    [
+      "New Message", "Nuevo mensaje"
+    ],
+    [
+      "Invite cancelled", "Invitacion cancelada"
+    ],
+    [
+      "Anyone can add", "Cualquiera puede agregar"
+    ],
+    [
+      "Only the owner can add", "Solo el propietario puede agregar"
+    ],
+    [
+      "Owner changed", "Propietario cambiado"
+    ],
+    [
+      "Select users...", "Seleccionar usuarios..."
+    ],
+    [
+      "New Group Chat", "Nuevo chat grupal"
+    ],
+    [
+      "New Direct Message", "Nuevo mensaje directo"
+    ],
+    [
+      "Group name", "Nombre del grupo"
+    ],
+    [
+      "<cl>Direct Message: Private chat with another user. Friends are instant, non-friends get a message request.</c>", "<cl>Mensaje directo: chat privado con otro usuario. Con amigos es instantaneo; a quienes no son amigos les llega una solicitud de mensaje.</c>"
+    ],
+    [
+      "<cy>Group Chat: Up to 10 users. The users you pick get an invite and join when they accept.</c>", "<cy>Chat grupal: hasta 10 usuarios. Los usuarios que elijas reciben una invitacion y se unen cuando la aceptan.</c>"
+    ],
+    [
+      "- %i unavailable", "- %i no disponible"
+    ],
+    [
+      "- %i invited", "- %i invitado"
+    ],
+    [
+      "Group chat created", "Chat grupal creado"
+    ],
+    [
+      "Description is too long.", "La descripcion es demasiado larga."
+    ],
+    [
+      "Please enter a message.", "Por favor, escribe un mensaje."
+    ],
+    [
+      "Please enter a subject.", "Por favor, escribe un asunto."
+    ],
+    [
+      "Please select a recipient.", "Por favor, selecciona un destinatario."
+    ],
+    [
+      "View Profile", "Ver Perfil"
+    ],
+    [
+      "Lock Conversation", "Bloquear Conversacion"
+    ],
+    [
+      "Unlock Conversation", "Desbloquear Conversacion"
+    ],
+    [
+      "Leave this group chat?", "¿Salir de este chat grupal?"
+    ],
+    [
+      "<cy>You are the last member, so the group chat will end.</c>", "<cy>Eres el ultimo miembro, asi que el chat grupal terminara.</c>"
+    ],
+    [
+      "<cl>You can only rejoin if %s invites you back.</c>", "<cl>Solo podras volver a entrar si %s te invita de nuevo.</c>"
+    ],
+    [
+      "a member", "un miembro"
+    ],
+    [
+      "the owner", "el propietario"
+    ],
+    [
+      "the new owner", "el nuevo propietario"
+    ],
+    [
+      "Cancel Request", "Cancelar Solicitud"
+    ],
+    [
+      "Clear this conversation?", "¿Vaciar esta conversacion?"
+    ],
+    [
+      "<cy>Your message history will be permanently deleted.", "<cy>Tu historial de mensajes se borrara de forma permanente."
+    ],
+    [
+      "%s can still message you unless you block or unfriend them.</c>", "%s aun puede escribirte a menos que lo bloquees o lo elimines de tus amigos.</c>"
+    ],
+    [
+      "Clears the conversation on your side.", "Vacia la conversacion de tu lado."
+    ],
+    [
+      "<cy>It comes back when a new message arrives.</c>", "<cy>Vuelve a aparecer cuando llega un mensaje nuevo.</c>"
+    ],
+    [
+      "Unlock this conversation?", "¿Desbloquear esta conversacion?"
+    ],
+    [
+      "Lock this conversation?", "¿Bloquear esta conversacion?"
+    ],
+    [
+      "<cy>Everyone keeps reading, nobody can send or add.</c>", "<cy>Todos pueden seguir leyendo, pero nadie puede enviar ni agregar.</c>"
+    ],
+    [
+      "Remove Group Chat", "Quitar Chat Grupal"
+    ],
+    [
+      "Remove this group chat?", "¿Quitar este chat grupal?"
+    ],
+    [
+      "<cy>You will no longer be able to read or report it.</c>", "<cy>Con esto ya no podras leerlo ni reportarlo.</c>"
+    ],
+    [
+      "Leave Group Chat", "Salir del Chat Grupal"
+    ],
+    [
+      "<cy>Ownership will pass to the member who", "<cy>La propiedad pasara al miembro que"
+    ],
+    [
+      "has been here the longest.</c>", "lleva mas tiempo aqui.</c>"
+    ],
+    [
+      "Conversation unpinned", "Conversacion desfijada"
+    ],
+    [
+      "Conversation pinned", "Conversacion fijada"
+    ],
+    [
+      "Cancel this request?", "¿Cancelar esta solicitud?"
+    ],
+    [
+      "<cy>The message will be removed. You can send a new request later.</c>", "<cy>El mensaje se removera. Podras enviar una nueva solicitud mas tarde.</c>"
+    ],
+    [
+      "Clear Messages", "Vaciar mensajes"
+    ],
+    [
+      "Leave Conversation", "Salir de la conversacion"
+    ],
+    [
+      "Friends can still message you. Non-friends will need to send a new message request.</c>", "Los amigos aun pueden escribirte. Quienes no son amigos deberan enviar una nueva solicitud de mensaje.</c>"
+    ],
+    [
+      "Leave this conversation?", "¿Salir de esta conversacion?"
+    ],
+    [
+      "%s will need to send you a new message request to contact you again.</c>", "%s debera enviarte una nueva solicitud de mensaje para contactarte de nuevo.</c>"
+    ],
+    [
+      "Messages cleared", "Mensajes vaciados"
+    ],
+    [
+      "Left conversation", "Saliste de la conversacion"
+    ],
+    [
+      "Group chat removed", "Chat grupal quitado"
+    ],
+    [
+      "Left group chat", "Saliste del chat grupal"
+    ],
+    [
+      "Request cancelled", "Solicitud cancelada"
+    ],
+    [
+      "Conversation unlocked", "Conversacion desbloqueada"
+    ],
+    [
+      "Conversation locked", "Conversacion bloqueada"
+    ],
+    [
+      "No matches", "Sin coincidencias"
+    ],
+    [
+      "invited you %s ago", "te invito hace %s"
+    ],
+    [
+      "Message Request - %s ago", "Solicitud de mensaje - hace %s"
+    ],
+    [
+      "%i Member%s", "%i Miembro%s"
+    ],
+    [
+      "Message requests and group invites wait here.", "Las solicitudes de mensajes y grupos esperan aqui."
+    ],
+    [
+      "Accepting a request opens the conversation, while accepting an invite joins the group chat.", "Aceptar una solicitud abre la conversacion, mientras que aceptar una invitacion te une al chat grupal."
+    ],
+    [
+      "<cy>Ignore</c> moves it to the Ignored view. The sender is not told.", "<cy>Ignorar</c> lo mueve a la vista de Ignorados. Al remitente no se le avisa."
+    ],
+    [
+      "Ignored requests and invites can still be accepted later.", "Las solicitudes e invitaciones ignoradas aun se pueden aceptar mas tarde."
+    ],
+    [
+      "Requests and invites expire <cg>14 days</c> after they are sent and are then removed from both views.", "Las solicitudes e invitaciones caducan <cg>14 dias</c> despues de enviarse y luego se quitan de ambas vistas."
+    ],
+    [
+      "Enter a name", "Escribe un nombre"
+    ],
+    [
+      "Everyone sees this name", "Todos ven este nombre"
+    ],
+    [
+      "Rename Group Chat", "Renombrar Chat Grupal"
+    ],
+    [
+      "Joined group chat", "Te uniste al chat grupal"
+    ],
+    [
+      "Request accepted", "Solicitud aceptada"
+    ],
+    [
+      "Ignore this?", "¿Ignorar esto?"
+    ],
+    [
+      "<cy>They won't be notified.", "<cy>No se les avisara."
+    ],
+    [
+      "Change your mind under Ignored.</c>", "Puedes cambiar de opinion en Ignorados.</c>"
+    ],
+    [
+      "No pending invites", "Sin invitaciones pendientes"
+    ],
+    [
+      "Nothing ignored", "Nada ignorado"
+    ],
+    [
+      "Search term", "Termino de busqueda"
+    ],
+    [
+      "Search Conversation", "Buscar en la Conversacion"
+    ],
+    [
+      "Rename failed", "Error al renombrar"
+    ],
+    [
+      "Description updated", "Descripcion actualizada"
+    ],
+    [
+      "Icon updated", "Icono actualizado"
+    ],
+    [
+      "No description", "Sin descripcion"
+    ],
+    [
+      "Describe this group chat", "Describe este chat grupal"
+    ],
+    [
+      "Please wait", "Por favor, espera"
+    ],
+    [
+      "Enter at least 2 characters", "Escribe al menos 2 caracteres"
+    ],
+    [
+      "(message removed)", "(mensaje removido)"
+    ],
+    [
+      "(no description)", "(sin descripcion)"
+    ],
+    [
+      "Message Request", "Solicitud de mensaje"
+    ],
+    [
+      "Group Invite", "Invitacion a grupo"
+    ],
+    [
+      "Failed to load info", "No se pudo cargar la informacion"
+    ],
+    [
+      "Song Usage", "Uso de la cancion"
+    ],
+    [
+      "<cl>Blue arrow</c> = Levels uploaded with this song.", "<cl>Flecha azul</c> = Niveles subidos con esta cancion."
+    ],
+    [
+      "<cy>Star</c> = Rated levels using this song.", "<cy>Estrella</c> = Niveles calificados que usan esta cancion."
+    ],
+    [
+      "<cg>Green arrow</c> = Total downloads for rated levels.", "<cg>Flecha verde</c> = Descargas totales de los niveles calificados."
+    ],
+    [
+      "<cy>Rated levels are grouped by difficulty and rating.</c>", "<cy>Los niveles calificados se agrupan por dificultad y calificacion.</c>"
+    ],
+    [
+      "<cl>Only a level's main song is counted.</c>", "<cl>Solo se cuenta la cancion principal de un nivel.</c>"
+    ],
+    [
+      "No rated levels", "Sin niveles calificados"
+    ],
+    [
+      "Death History", "Historial de muertes"
+    ],
+    [
+      "Death List", "Lista de muertes"
+    ],
+    [
+      "Death Distribution", "Distribucion de muertes"
+    ],
+    [
+      "Death Tracker", "Registro de muertes"
+    ],
+    [
+      "Summary (All-Time)", "Resumen (Siempre)"
+    ],
+    [
+      "Deaths are grouped into <cy>sessions</c>.", "Las muertes se agrupan en <cy>sesiones</c>."
+    ],
+    [
+      "A new session starts after 30+ minutes away.", "Una nueva sesion empieza tras 30 o mas minutos de ausencia."
+    ],
+    [
+      "<cy>Rate</c> shows how deadly a spot is.", "<cy>Tasa</c> muestra lo mortal que es un punto."
+    ],
+    [
+      "<cl>Of the runs that reached it, the percent that died there.</c>", "<cl>De los jugadores que llegaron hasta ahi, el porcentaje que murio ahi.</c>"
+    ],
+    [
+      "The <cg>100</c> column counts completions.", "La columna num. <cg>100</c>, dice cuantos completaron el nivel."
+    ],
+    [
+      "<cy>Startpos</c> runs are tracked separately from full runs.", "Las partidas con <cy>Startpos</c> se registran por separado de las partidas completas."
+    ],
+    [
+      "Practice attempts and runs using cheats are not tracked.", "Los intentos en practica y las partidas con trampas no se registran."
+    ],
+    [
+      "World Survival", "Supervivencia mundial"
+    ],
+    [
+      "Session %i / %i%s%s", "Sesion %i / %i%s%s"
+    ],
+    [
+      "No data yet", "Sin datos"
+    ],
+    [
+      "Global: You beat", "Global: Superas al"
+    ],
+    [
+      "of players", "de los jugadores"
+    ],
+    [
+      "Session %i%s%s", "Sesion %i%s%s"
+    ],
+    [
+      "No deaths in this view.", "Sin muertes en esta vista."
+    ],
+    [
+      "From %i%%  (%i runs)", "Desde %i%%  (%i partidas)"
+    ],
+    [
+      "Attempt Progress", "Progreso del intento"
+    ],
+    [
+      "Session Best", "Mejor de la sesion"
+    ],
+    [
+      "New Best!", "¡Nuevo Record!"
+    ],
+    [
+      "No attempts recorded.", "Sin intentos registrados."
+    ],
+    [
+      "Startpos Runs", "Partidas con Startpos"
+    ],
+    [
+      "Full Runs", "Partidas Completas"
+    ],
+    [
+      "Go To Session", "Ir A La Sesion"
+    ],
+    [
+      "PROGRESS (%)", "PROGRESO (%)"
+    ],
+    [
+      "No sessions yet.", "Aun no hay sesiones."
+    ],
+    [
+      "No attempts yet.", "Aun no hay intentos."
+    ],
+    [
+      "REACHED %", "ALCANZADO %"
+    ],
+    [
+      "RATE %", "TASA %"
+    ],
+    [
+      "BEST %", "MEJOR %"
+    ],
+    [
+      "Death Markers", "Marcadores de muertes"
+    ],
+    [
+      "How often markers show when you die.", "Con que frecuencia aparecen los marcadores cuando mueres."
+    ],
+    [
+      "Lower settings only show them for <cy>new bests</c>, <cy>repeated deaths</c> at one spot, or spots <cy>deadly to everyone</c>.", "Los ajustes mas bajos solo los muestran en <cy>Nuevos records</c>, <cy>Muertes repetidas</c> y en un mismo punto o puntos <cy>Muertes para todos</c>."
+    ],
+    [
+      "<cl>Always</c> shows them on every death.", "<cl>Siempre</c> se muestra en cada muerte."
+    ],
+    [
+      "<cl>No Progress triggers in this level, less info:</c>", "<cl>Sin comandos de Progreso en este nivel, menos informacion:</c>"
+    ],
+    [
+      "<cl>Of the players that reached the spot:</c>", "<cl>De los jugadores que llegaron al punto:</c>"
+    ],
+    [
+      "<cg>Local Markers:</c> Your deaths.", "<cg>Marcadores locales:</c> Tus muertes."
+    ],
+    [
+      "<cl>Label counts your deaths near that spot.</c>", "<cl>La etiqueta cuenta tus muertes cerca de ese punto.</c>"
+    ],
+    [
+      "<cr>Global Markers:</c> Online players.", "<cr>Marcadores globales:</c> Jugadores en linea."
+    ],
+    [
+      "Global Markers", "Marcadores globales"
+    ],
+    [
+      "Shows your own deaths as markers in the level.", "Muestra tus propias muertes como marcadores en el nivel."
+    ],
+    [
+      "Local Markers", "Marcadores locales"
+    ],
+    [
+      "Display Duration", "Duracion de visualizacion"
+    ],
+    [
+      "<cg>Increase</c> or <cr>decrease</c> the death marker <cy>display time</c>.", "<cg>Aumenta</c> o <cr>reduce</c> el <cy>tiempo de visualizacion</c> de los marcadores de muerte."
+    ],
+    [
+      "<cl>Animations are not affected.</c>", "<cl>Las animaciones no se ven afectadas.</c>"
+    ],
+    [
+      "Disable Sound", "Desactivar sonido"
+    ],
+    [
+      "Markers appear instantly when you die, without the pop-in animation.", "Los marcadores aparecen al instante cuando mueres, sin la animacion de aparicion."
+    ],
+    [
+      "Disable Anim", "Desactivar anim."
+    ],
+    [
+      "Tints your local markers with your primary color instead of your secondary color.", "Tinye tus marcadores locales con tu color principal en lugar del secundario."
+    ],
+    [
+      "Switch Color", "Cambiar color"
+    ],
+    [
+      "Shows where all players die. Downloaded automatically for online levels.", "Muestra donde mueren todos los jugadores. Se descarga automaticamente en los niveles en linea."
+    ],
+    [
+      "Limited Labels", "Etiquetas limitadas"
+    ],
+    [
+      "Hides the count and rate labels.", "Oculta las etiquetas de cantidad y tasa."
+    ],
+    [
+      "Hide Labels", "Ocultar etiquetas"
+    ],
+    [
+      "Hides all death markers.", "Oculta todos los marcadores de muerte."
+    ],
+    [
+      "Disable Markers", "Desactivar marcadores"
+    ],
+    [
+      "Mutes the marker pop-in sound.", "Silencia el sonido de aparicion de los marcadores."
+    ],
+    [
+      "Death markers cleared", "Marcadores de muerte borrados"
+    ],
+    [
+      "Clear your saved <cb>death markers</c> for this level? Death stats are not affected. This cannot be undone.", "Borrar tus <cb>marcadores de muerte</c> guardados de este nivel? Las estadisticas de muertes no se ven afectadas. No se puede deshacer."
+    ],
+    [
+      "Clear Markers", "Borrar marcadores"
+    ],
+    [
+      "<cr>Death markers</c> stay visible in <cl>Practice mode</c>,", "<cr>Los marcadores de muerte</c> siguen visibles en <cl>modo Practica</c>,"
+    ],
+    [
+      "from a <cy>Start pos</c>, or in your <cg>local created</c> levels.", "desde un <cy>Start pos</c>, o en tus niveles <cg>creados localmente</c>."
+    ],
+    [
+      "Normal runs use the <cp>Frequency</c> setting.", "Las partidas normales usan el ajuste de <cp>Frecuencia</c>."
+    ],
+    [
+      "Live Practice Markers", "Marcadores de practica en vivo"
+    ],
+    [
+      "Only shows the global label where you died. Ignored in the editor.", "Solo muestra la etiqueta global donde moriste. Se ignora en el editor."
+    ],
+    [
+      "Death Stats", "Estadisticas de muertes"
+    ],
+    [
+      "Enter a valid level ID.", "Escribe un ID de nivel valido."
+    ],
+    [
+      "Clear Fetched", "Borrar Obtenidos"
+    ],
+    [
+      "Clear Local", "Borrar Locales"
+    ],
+    [
+      "Enter a level ID, then Fetch.", "Escribe un ID de nivel y luego pulsa Obtener."
+    ],
+    [
+      "Fetched death data cleared.", "Datos de muertes obtenidos borrados."
+    ],
+    [
+      "Local death data cleared.", "Datos de muertes locales borrados."
+    ],
+    [
+      "v%d   %d players   %d spots", "v%d   %d jugadores   %d puntos"
+    ],
+    [
+      "No death data for level %d.", "Sin datos de muertes para el nivel %d."
+    ],
+    [
+      "No death data for level %d (v%d).", "Sin datos de muertes para el nivel %d (v%d)."
+    ],
+    [
+      "Fetch failed.", "Error al obtener."
+    ],
+    [
+      "Clear your death stats for this level? <cb>Death markers</c> are not affected. This cannot be undone.", "Borrar tus estadisticas de muertes de este nivel? Los <cb>marcadores de muerte</c> no se ven afectados. No se puede deshacer."
+    ],
+    [
+      "Clear Data", "Borrar datos"
+    ],
+    [
+      "Auto-Scroll To Cluster", "Desplazar automaticamente al grupo"
+    ],
+    [
+      "Death data cleared", "Datos de muertes borrados"
+    ],
+    [
+      "Color 1", "Color 1"
+    ],
+    [
+      "Color 2", "Color 2"
+    ],
+    [
+      "Channel ID", "ID de canal"
+    ],
+    [
+      "Change the attributes of a <cg>color channel</c>. Each color channel is separated by a <cy>Color ID</c>, which goes up to 999.", "Cambia los atributos de un <cg>canal de color</c>. Cada canal de color se distingue por un <cy>ID de color</c>, que llega hasta 999."
+    ],
+    [
+      "This color channel can then be set in specific objects.", "Este canal de color se puede asignar luego a objetos especificos."
+    ],
+    [
+      "<cl>Copy Color</c> inherits color from another channel.", "<cl>Copiar color</c> hereda el color de otro canal."
+    ],
+    [
+      "- Find the BPM of a song.", "- Encuentra el BPM de una cancion."
+    ],
+    [
+      "- Tap to the beat.", "- Toca al ritmo."
+    ],
+    [
+      "- Recording starts on first tap.", "- La grabacion empieza con el primer toque."
+    ],
+    [
+      "- Tap on the screen to the beat.", "- Toca la pantalla al ritmo."
+    ],
+    [
+      "- Tap on the stop button to finish.", "- Toca el boton de detener para terminar."
+    ],
+    [
+      "- Create guidelines for custom songs.", "- Crea guias para canciones personalizadas."
+    ],
+    [
+      "- Each tap will be shown as a line in the editor.", "- Cada toque se mostrara como una linea en el editor."
+    ],
+    [
+      "- Multiple recordings will be merged into one.", "- Varias grabaciones se combinaran en una."
+    ],
+    [
+      "- Use the clear button to reset the guidelines.", "- Usa el boton de limpiar para reiniciar las guias."
+    ],
+    [
+      "- Tap on the screen to create markers.", "- Toca la pantalla para crear marcadores."
+    ],
+    [
+      "Guidelines can be used to make it easier to syncronize music and gameplay. Create your own custom song guidelines using this interface. Tap on record to start recording, then tap on the screen to create markings. Press on the stop button to stop recording and save your created guidelines.", "Las guias pueden usarse para facilitar la sincronizacion entre la musica y el juego. Crea tus propias guias con esta interfaz. Pulsa en grabar para empezar la grabacion, luego toca la pantalla para crear marcas. Presiona el boton de detener para finalizar la grabacion y guardar tus guias creadas."
+    ],
+    [
+      "Versus mode has been <co>delayed</c>,", "El modo Versus se ha <co>retrasado</c>,"
+    ],
+    [
+      "but it's in the works!", "¡pero esta en camino!"
+    ],
+    [
+      "<co>I HAVE SAID TOO MUCH!", "<co>¡HE DICHO DEMASIADO!"
+    ],
+    [
+      "QUICKLY TO THE <i050><s260>CHOPPER!</s></i></c>", "¡RAPIDO AL <i050><s260>HELICOPTERO!</s></i></c>"
+    ],
+    [
+      "Player used knock.<d040>", "El jugador uso golpe.<d040>"
+    ],
+    [
+      "Who else could we <cr>blame</c>?", "¿A quien mas podriamos <cr>culpar</c>?"
+    ],
+    [
+      "We're not even real.", "Ni siquiera somos reales."
+    ],
+    [
+      "Well, well, well.<d035>", "Vaya, vaya, vaya.<d035>"
+    ],
+    [
+      "Look who it is.", "Mira quien es."
+    ],
+    [
+      "The <co>door</c> is open.<d040>", "La <co>puerta</c> esta abierta.<d040>"
+    ],
+    [
+      "Time to find out<d010>.<d010>.<d010>.", "Es hora de descubrirlo<d010>.<d010>.<d010>."
+    ],
+    [
+      "I see you have the <cg>keys</c>.<d040>", "Veo que tienes las <cg>llaves</c>.<d040>"
+    ],
+    [
+      "But what comes next?", "¿Pero que viene despues?"
+    ],
+    [
+      "Collect <cy>%i</c> more <cg>key%s</c>,<d020>", "Obten <cy>%i</c> <cg>mas%s</c> llaves<d020>"
+    ],
+    [
+      "Bring me <cy>5</c> <cg>keys</c>,<d020>", "Traeme <cy>5</c> <cg>llaves</c>,<d020>"
+    ],
+    [
+      "Select <cg>color channel</c> to apply to the selected object(s). Edit the properties of the selected channel in the bottom right.", "Selecciona el <cg>canal de color</c> para aplicarlo al objeto/s. Edita las propiedades del canal seleccionado abajo a la derecha."
+    ],
+    [
+      "<cy>Next Free</c> uses the next unused color channel ID,", "<cy>Siguiente Libre</c>: usa la siguiente ID de color sin usar,"
+    ],
+    [
+      "which goes up to 999 maximum.", "que llega hasta 999 como maximo."
+    ],
+    [
+      "<cl>HSV</c> lets you change the hue, saturation, and brightness of the selected object(s) (and not the channel as a whole).", "<cl>HSV</c>: te permite cambiar el tono, saturacion y brillo del objeto/s seleccionado/s (y no del canal completo)."
+    ],
+    [
+      "The <cp>Copy and Paste</c> buttons allow you to quickly apply to other objects.", "Los botones <cp>Copiar y pegar</c> te permiten aplicarlo rapidamente a otros objetos."
+    ],
+    [
+      "Please update your application to download this level.", "Por favor, actualiza el juego para descargar este nivel."
+    ],
+    [
+      "like <cg>comments</c>", "dar me gusta a <cg>comentarios</c>"
+    ],
+    [
+      "%s since <cy>%s</c>", "%s desde <cy>%s</c>"
+    ],
+    [
+      "this user", "este usuario"
+    ],
+    [
+      "Message removed!", "¡Mensaje removido!"
+    ],
+    [
+      "Stop notifications from <cg>%s</c>?", "¿Dejar de recibir notificaciones de <cg>%s</c>?"
+    ],
+    [
+      "You stay friends / followers. Unmute from the Muted tab in your friends list.", "Siguen siendo amigos / seguidores. Quita el silencio desde la pestana Silenciados de tu lista de amigos."
+    ],
+    [
+      "Delete SFX", "Borrar SFX"
+    ],
+    [
+      "Do you want to <cr>Delete</c> this SFX?", "¿Quieres <cr>borrar</c> este SFX?"
+    ],
+    [
+      "SFX Deleted", "SFX borrado"
+    ],
+    [
+      "Files: %i", "Archivos: %i"
+    ],
+    [
+      "No SFX loaded", "Ningun SFX cargado"
+    ],
+    [
+      "SFX Title", "Titulo del SFX"
+    ],
+    [
+      "SFX ID", "ID del SFX"
+    ],
+    [
+      "SFX is not allowed for use.", "Este SFX no esta permitido para su uso."
+    ],
+    [
+      "Failed to fetch SFX info.", "No se pudo obtener la informacion del SFX."
+    ],
+    [
+      "Download canceled.", "Descarga cancelada."
+    ],
+    [
+      "Download failed. Please try again later.", "Error en la descarga. Por favor, intentalo de nuevo mas tarde."
+    ],
+    [
+      "Sound Info", "Informacion del sonido"
+    ],
+    [
+      "There are thousands of great custom songs for you to choose from Newgrounds. Please do not upload music you did not create. You are only allowed to use songs from artists that have been scouted on Newgrounds. For more information, please check the <cy>Audio Guidelines</c>.", "Hay miles de excelentes canciones personalizadas entre las que puedes elegir en Newgrounds. Por favor, no subas musica que no hayas creado. Solo puedes usar canciones de artistas que hayan sido seleccionados en Newgrounds. Para mas informacion, consulta las <cy>Directrices de audio</c>."
+    ],
+    [
+      "Newgrounds Info", "Informacion de Newgrounds"
+    ],
+    [
+      "Each <cg>song</c> has a <cl>unique ID</c> that can be found on <cy>Newgrounds.com</c>. If a song has the address <cl>www.newgrounds.com/audio/listen/</c><cy>568699</c>,", "Cada <cg>cancion</c> tiene una <cl>ID unica</c> que puedes encontrar en <cy>Newgrounds.com</c>. Si la cancion tiene la direccion <cl>www.newgrounds.com/audio/listen/</c><cy>568699</c>,"
+    ],
+    [
+      "then the song ID is <cy>568699</c>.", "entonces la ID de la cancion es <cy>568699</c>."
+    ],
+    [
+      "Custom Songs", "Canciones personalizadas"
+    ],
+    [
+      "<cl>Fade in:</c> Song starts with a fade in.", "<cl>Aparecer:</c> La cancion empieza con un fundido de entrada."
+    ],
+    [
+      "<cy>Fade out:</c> Song fades out at the end of the level.", "<cy>Desvanecer:</c> La cancion se desvanece al final del nivel."
+    ],
+    [
+      "<cg>Offset:</c> Change the start time of the song.", "<cg>Desfase:</c> Cambia el tiempo de inicio de la cancion."
+    ],
+    [
+      "Dont Reset", "No reiniciar"
+    ],
+    [
+      "1. Find a song on Newgrounds.com", "1. Busca una cancion en Newgrounds.com"
+    ],
+    [
+      "Open Library", "Abrir biblioteca"
+    ],
+    [
+      "Connect with NCS", "Conectar con NCS"
+    ],
+    [
+      "All NCS catalogue is <cs>copyright free</c>, allowing all content creators to <cs>monetise their content</c> on platforms like YouTube and Twitch!", "Todo el catalogo de NCS esta <cs>libre de derechos de autor</c>, lo que permite a todos los creadores <cs>monetizar su contenido</c> en plataformas como YouTube y Twitch."
+    ],
+    [
+      "Usage Policy", "Politica de uso"
+    ],
+    [
+      "Artist Name", "Nombre del artista"
+    ],
+    [
+      "Song ID", "ID de la cancion"
+    ],
+    [
+      "Song Title", "Titulo de la cancion"
+    ],
+    [
+      "Do you want to <cr>delete</c> this song?", "¿Quieres <cr>borrar</c> esta cancion?"
+    ],
+    [
+      "Delete Song", "Borrar cancion"
+    ],
+    [
+      "Song Deleted", "Cancion borrada"
+    ],
+    [
+      "Download complete.", "Descarga completada."
+    ],
+    [
+      "Download failed. Please try later.", "Error en la descarga. Por favor, intentalo mas tarde."
+    ],
+    [
+      "Some assets failed to download.", "Algunos recursos no se pudieron descargar."
+    ],
+    [
+      "Song is not allowed for use.", "La cancion no esta permitida para su uso."
+    ],
+    [
+      "Please <cg>update</c> your <cl>application</c> to download this <cy>level</c>.", "Por favor, <cg>actualiza</c> el <cl>juego</c> para descargar este <cy>nivel</c>."
+    ],
+    [
+      "Next one is a banger", "El siguiente es un temazo"
+    ],
+    [
+      "This is fun", "Esto es divertido"
+    ],
+    [
+      "I believe in you", "Creo en ti"
+    ],
+    [
+      "You can do it", "Tu puedes"
+    ],
+    [
+      "Do or do not. There is no try", "Hazlo o no lo hagas. No existe el intento"
+    ],
+    [
+      "The cake is a lie", "El pastel es una mentira"
+    ],
+    [
+      "I can't find anything", "No encuentro nada"
+    ],
+    [
+      "Why is this a thing?", "¿Por que existe esto?"
+    ],
+    [
+      "New event level in ... ?", "¿Nuevo nivel de evento en ... ?"
+    ],
+    [
+      "Events are pretty random", "Los eventos son bastante aleatorios"
+    ],
+    [
+      "The Mechanic", "El Mecanico"
+    ],
+    [
+      "This message is extremely rare.", "Este mensaje es extremadamente raro."
+    ],
+    [
+      "NEW EVENT! .... soon", "¡NUEVO EVENTO! .... pronto"
+    ],
+    [
+      "Why did I program this...", "¿Por que programe esto...?"
+    ],
+    [
+      "Next event in random hours from now", "Proximo evento en una cantidad aleatoria de horas"
+    ],
+    [
+      "When is the next event?", "¿Cuando es el proximo evento?"
+    ],
+    [
+      "A wild event appears!", "¡Aparece un evento salvaje!"
+    ],
+    [
+      "Let me cook", "Dejame cocinar"
+    ],
+    [
+      "This could be legendary", "Esto podria ser Legendario"
+    ],
+    [
+      "I wonder if it's a demon?", "¿Sera un demon?"
+    ],
+    [
+      "Uber gamer moment", "Momento super gamer"
+    ],
+    [
+      "Please wait, cooking.", "Por favor, espera, cocinando."
+    ],
+    [
+      "I don't think it's coming", "No creo que llegue"
+    ],
+    [
+      "Welcome to the event", "Bienvenido al evento"
+    ],
+    [
+      "Jump cube, jump", "Salta, cubo, salta"
+    ],
+    [
+      "Challenge accepted", "Desafio aceptado"
+    ],
+    [
+      "I wonder what's next", "Me pregunto que sigue"
+    ],
+    [
+      "Something epic is coming...", "Algo epico se acerca..."
+    ],
+    [
+      "Unlocking something... or not", "Desbloqueando algo... o no"
+    ],
+    [
+      "No event for you", "No hay evento para ti"
+    ],
+    [
+      "This looks interesting", "Esto parece interesante"
+    ],
+    [
+      "daily level", "nivel diario"
+    ],
+    [
+      "weekly demon", "demon semanal"
+    ],
+    [
+      "event level", "nivel de evento"
+    ],
+    [
+      "Event Level", "Nivel de evento"
+    ],
+    [
+      "Daily Level", "Nivel diario"
+    ],
+    [
+      "Free event is free", "El evento gratis es gratis"
+    ],
+    [
+      "Weekly Demon", "Demon semanal"
+    ],
+    [
+      "New %s in: %s", "Nuevo %s en: %s"
+    ],
+    [
+      "There is a <cy>new</c> %s available.", "Hay un <cy>nuevo</c> %s disponible."
+    ],
+    [
+      "Skip the current level and load the next?", "¿Saltar el nivel actual y cargar el siguiente?"
+    ],
+    [
+      "Skip level", "Saltar nivel"
+    ],
+    [
+      "<cs>Daily</c>", "<cs>Diario</c>"
+    ],
+    [
+      "Demon Key", "Llave Demon"
+    ],
+    [
+      "<cd>Event</c>", "<cd>Evento</c>"
+    ],
+    [
+      "<cr>Weekly</c>", "<cr>Semanal</c>"
+    ],
+    [
+      "You get <cy>stars</c> only. No diamonds, no bonus.", "Solo obtienes <cy>estrellas</c>. Sin diamantes ni bonus."
+    ],
+    [
+      "Unlock this %s level for <cy>%i</c> <cj>%s</c>?", "¿Desbloquear este nivel %s por <cy>%i</c> <cj>%s</c>?"
+    ],
+    [
+      "Demon Keys", "Llaves Demon"
+    ],
+    [
+      "You get <cy>stars</c> and the <cg>chest</c>, nothing else.", "Obtienes <cy>estrellas</c> y el <cg>cofre</c>, nada mas."
+    ],
+    [
+      "Recalled levels give <cy>stars</c> and count as completed dailies.", "Los niveles recuperados dan <cy>estrellas</c> y cuentan como diarios completados."
+    ],
+    [
+      "No diamonds, no orbs, no daily bonus.", "Sin diamantes, sin orbes, sin bonus diario."
+    ],
+    [
+      "<cl>Weekly</c> and <cp>Event</c> levels still give their <cg>chest</c>.", "Los niveles <cl>Semanales</c> y de <cp>Evento</c> siguen dando su <cg>cofre</c>."
+    ],
+    [
+      "ID: na", "ID: n/d"
+    ],
+    [
+      "Version: %i", "Version: %i"
+    ],
+    [
+      "Req. Coins:", "Monedas req.:"
+    ],
+    [
+      "Description [Optional]", "Descripcion [Opcional]"
     ]
   ]
 }
