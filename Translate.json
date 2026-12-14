@@ -493,6 +493,10 @@
       "1 a 20 de %i"
     ],
     [
+      "1 of %i",
+      "1 de %i"
+    ],
+    [
       "Report Level",
       "Reportar Nivel"
     ],
@@ -5330,10 +5334,6 @@
     [
       "OK",
       "Vale"
-    ],
-    [
-      "OK",
-      "Claro"
     ],
     [
       "yes",
