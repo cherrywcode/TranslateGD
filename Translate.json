@@ -5269,15 +5269,15 @@
     ],
     [
       " year ago",
-      " lapso"
+      " año"
     ],
     [
       "Uploaded: <cy>%s ago</c>",
-      "Subido: <cy>%s lapso</c>"
+      "Subido: <cy>hace %s</c>"
     ],
     [
       "Updated: <cy>%s ago</c>",
-      "Actualizado: <cy>%s lapso</c>"
+      "Actualizado: <cy>hace %s</c>"
     ],
     [
       "Upload Guidelines",
@@ -5842,6 +5842,110 @@
     [
       "Hyped",
       "Subidas"
+    ],
+    [
+      "<cg>Creator Points:</c> %s",
+      "<cg>Puntos de Creadores:</c> %s"
+    ],
+    [
+      "<cy>Stars:</c> %s",
+      "<cy>Estrellas:</c> %s"
+    ],
+    [
+      "<cb>Moons:</c> %s",
+      "<cb>Lunas:</c> %s"
+    ],
+    [
+      "<cf>Diamonds:</c> %s",
+      "<cf>Diamantes:</c> %s"
+    ],
+    [
+      "<co>Secret Coins:</c> %s",
+      "<co>Monedas Secretas:</c> %s"
+    ],
+    [
+      "<cc>User Coins:</c> %s",
+      "<cc>Monedas de Usuario:</c> %s"
+    ],
+    [
+      "<cr>Demons:</c> %s",
+      "<cr>Demonios:</c> %s"
+    ],
+    [
+      "Followers: <cg>%s</c>",
+      "Seguidores: <cg>%s</c>"
+    ],
+    [
+      "Following: <cy>%s</c>",
+      "Siguiendo: <cy>%s</c>"
+    ],
+    [
+      "My Socials",
+      "Mis Redes Sociales"
+    ],
+    [
+      "Following",
+      "Siguiendo"
+    ],
+    [
+      "Unfollowed",
+      "Dejando de Seguir"
+    ],
+    [
+      "Report",
+      "Reportar"
+    ],
+    [
+      "Copied to clipboard",
+      "Copiado al portapapeles"
+    ],
+    [
+      "%s since <cy>%s</c>",
+      "%s desde <cy>%s</c>"
+    ],
+    [
+      "Best Time: %s",
+      "Mejor Tiempo: %s"
+    ],
+    [
+      "Best: %i%%",
+      "Record Alcanzado: %i%%"
+    ],
+    [
+      "Skip",
+      "Saltar"
+    ],
+    [
+      "Skip",
+      "Omitir"
+    ],
+    [
+      "Skip",
+      "Siguiente"
+    ],
+    [
+      "Bonus:",
+      "Regalo:"
+    ],
+    [
+      "There is a <cy>new</c> daily level available.",
+      "Hay un <cy>nuevo</c> nivel diario disponible."
+    ],
+    [
+      "There is a <cy>new</c> weekly level available.",
+      "Hay un <cy>nuevo</c> nivel semanal disponible."
+    ],
+    [
+      "There is a <cy>new</c> event level available.",
+      "Hay un <cy>nuevo</c> nivel de evento disponible."
+    ],
+    [
+      "Skip the current level and load the next?",
+      "¿Saltar el nivel actual y cargar el siguiente?"
+    ],
+    [
+      "Skip the current level and load the next?",
+      "Sin bromas, ¿Quieres omitir y cargar el siguiente?"
     ]
   ],
   "Alertas": [
@@ -5860,6 +5964,56 @@
     [
       "News!",
       "Nuevos!"
+    ]
+  ],
+  "Noticias": [
+    [
+      "News",
+      "Noticias"
+    ],
+    [
+      "News",
+      "Novedades"
+    ],
+    [
+      "News",
+      "Lo nuevo de <co>Geometry Dash</c>"
+    ],
+    [
+      "December 6, 2026",
+      "Diciembre 6, 2026"
+    ],
+    [
+      "Discord Server Creator Contest 3",
+      "Concurso de Creadores de Discord 3"
+    ],
+    [
+      "The Discord Creator Contest is here! Watch the video for more info :)",
+      "¡El Concurso de Creadores de Discord está aquí! Mira el video para más información :)"
+    ],
+    [
+      "November 28, 2026",
+      "Noviembre 28, 2026"
+    ],
+    [
+      "New Event Level: Sawdust",
+      "Nuevo Nivel de Evento: Sawdust"
+    ],
+    [
+      "New Event level \"Sawdust\" by ivyteal is available to play now!",
+      "¡El nuevo nivel de evento \"Sawdust\" de ivyteal ya está disponible para jugar!"
+    ],
+    [
+      "November 2, 2026",
+      "Noviembre 2, 2026"
+    ],
+    [
+      "New Event Level: INTRUST",
+      "Nuevo Nivel de Evento: INTRUST"
+    ],
+    [
+      "New Event level \"INTRUST\" by MaxxoRMeN is available to play now!",
+      "¡El nuevo nivel de evento \"INTRUST\" de MaxxoRMeN ya está disponible para jugar!"
     ]
   ],
   "Dialogs": [
@@ -6213,67 +6367,34 @@
       "%isec", "%iseg"
     ],
     [
-      "minute ago", " minuto atras"
+      " minute ago", " minuto atras"
     ],
     [
-      "hours ago", " horas atras"
+      " hours ago", " horas atras"
     ],
     [
-      "minutes ago", " minutos atras"
+      " minutes ago", " minutos atras"
     ],
     [
-      "day ago", " hace un dia"
+      " day ago", " hace un dia"
     ],
     [
-      "hour ago", " hace una hora"
+      " hour ago", " hace una hora"
     ],
     [
-      "days ago", " dias atras"
+      " days ago", " dias atras"
     ],
     [
-      "year ago", " hace un anio"
+      " year ago", " hace un anio"
     ],
     [
-      "month ago", " hace un mes"
+      " month ago", " hace un mes"
     ],
     [
-      "years ago", " anios atras"
+      " years ago", " anios atras"
     ],
     [
       "minute", "minuto"
-    ],
-    [
-      "minutes", "minutos"
-    ],
-    [
-      "hour", "hora"
-    ],
-    [
-      "hours", "horas"
-    ],
-    [
-      "day", "dia"
-    ],
-    [
-      "days", "dias"
-    ],
-    [
-      "month", "mes"
-    ],
-    [
-      "months", "meses"
-    ],
-    [
-      "year", "año"
-    ],
-    [
-      "years", "años"
-    ],
-    [
-      "second", "segundo"
-    ],
-    [
-      "seconds", "segundos"
     ],
     [
       "Cannot use this email", "No se puede usar este correo electronico"
