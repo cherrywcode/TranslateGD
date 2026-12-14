@@ -5909,7 +5909,11 @@
     ],
     [
       "Best: %i%%",
-      "Record Alcanzado: %i%%"
+      "Record: %i%%"
+    ],
+    [
+      "Best:",
+      "Record:"
     ],
     [
       "Skip",
@@ -5921,7 +5925,7 @@
     ],
     [
       "Skip",
-      "Siguiente"
+      "Skipear"
     ],
     [
       "Bonus:",
@@ -5945,7 +5949,11 @@
     ],
     [
       "Skip the current level and load the next?",
-      "Sin bromas, ¿Quieres omitir y cargar el siguiente?"
+      "¿Quieres omitir y cargar el siguiente?"
+    ],
+    [
+      "%ss Levels",
+      "Niveles de %s"
     ]
   ],
   "Alertas": [
@@ -5977,7 +5985,7 @@
     ],
     [
       "News",
-      "Lo nuevo de <co>Geometry Dash</c>"
+      "Nueva Informacion"
     ],
     [
       "December 6, 2026",
