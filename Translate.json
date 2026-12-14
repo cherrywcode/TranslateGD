@@ -5976,12 +5976,56 @@
   ],
   "Noticias": [
     [
+      "%i of %i",
+      "%i de %i"
+    ],
+    [
       "News",
       "Noticias"
     ],
     [
       "News",
       "Novedades"
+    ],
+    [
+      "Loading news",
+      "Cargando Novedades"
+    ],
+    [
+      "Could not load news",
+      "No se pudieron cargar las noticias"
+    ],
+    [
+      "No news yet!",
+      "No hay noticias"
+    ],
+    [
+      "Tap to retry",
+      "Toca para volver a intentarlo"
+    ],
+    [
+      "Open Link",
+      "Abrir Enlace"
+    ],
+    [
+      "Open YouTube",
+      "Abrir YouTube"
+    ],
+    [
+      "Open YouTube",
+      "Abrir YouTube"
+    ],
+    [
+      "Open <cy>%s</c> in your browser?",
+      "¿Deseas abrir <cy>%s</c> en tu navegador?"
+    ],
+    [
+      "Open this link in your browser?",
+      "¿Deseas abrir este link en tu navegador?"
+    ],
+    [
+      "Watch this video on <cy>YouTube</c>?",
+      "¿Deseas ver este video en <cy>YouTube</c>?"
     ],
     [
       "December 6, 2026",
