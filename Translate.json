@@ -162,11 +162,13 @@
     ],
     [
       "Met!",
-      "Hallado!"
+      "Hallado!",
+      0.7
     ],
     [
       "Welcome!",
-      "Bienvenido!"
+      "Bienvenido!",
+      0.9
     ],
     [
       "The Cursed Thorn",
@@ -183,6 +185,10 @@
     [
       "Then",
       "p"
+    ],
+    [
+      "Find Users",
+      "Encontrar Usuarios"
     ],
     [
       "Download the soundtrack",
