@@ -6426,6 +6426,40 @@
       "<cl>No, todavia roto...</c>"
     ]
   ],
+  "SHOP_005": [
+    [
+      "Diamond Shopkeeper",
+      "Comerciante de Joyas"
+    ],
+    [
+      "<cl>gLiTz sCraPe sParKLe TwiNkLe<d010>.<d010>.<d010>.</c>.",
+      "<cl>BrIlLo, dEsTelLo, CeNTello, pArpaDeo<d010>.<d010>.<d010>.</c>."
+    ],
+    [
+      "<cl>gRasP sHinEe tWinKleR<d010>.<d010>.<d010>. <d050>cLiNk!</c>",
+      "<cl>AGarRar, bRilLaR, cEnTElLeAr<d010>.<d010>.<d010>. <d050>¡TiNm!</c>"
+    ],
+    [
+      "<cy><i050><s260>bRinG</s> <d040><s260>ShiNy!</c></s></i>",
+      "<cy><i048><s260>¡TrAe</s> <i056><s260>aLgO<d040> <s260>BrIlLaNtE!</c></s></i>"
+    ],
+    [
+      "<cl>sHimMeR glOrP<d010>.<d010>.<d010>. cRyStAl sHine!</c>",
+      "<cl>ReSplaNdor<d010>.<d010>.<d010>. ¡bRilAnte cRiStAl!</c>"
+    ],
+    [
+      "<cg>1000</c><d010>.<d010>.<d010>. <cy><i050><s260>bRinG</s> <d040><s260>ShiNy!</c></s></i>",
+      "<cg>1000</c><d010>.<d010>.<d010>. <cy><i048><s260>¡TrAe</s> <i056><s260>aLgO<d040> <s260>BrIlLaNtE!</c></s></i>"
+    ],
+    [
+      "<cy>1000</c><cl><d010>.<d010>.<d010>. gLiSten gLoRp sPaRkle?</c>",
+      "<cy>1000</c><cl><d010>.<d010>.<d010>. ¿BrIlLo ReSplaNdeCeR dEsTelLaR?</c>"
+    ],
+    [
+      "<cl>.<d010>.<d010>.<d020>.<d030>.<d050></c> <cy>sHiNY</c><cl>?</c>",
+      "<cl>.<d010>.<d010>.<d020>.<d030>.<d050></c> <cy>¿bRiNLaNtE</c><cl>?</c>"
+    ]
+  ],
   "THE_TOWER": [
     [
       "Where do you <cl>think</c> you're going?",
