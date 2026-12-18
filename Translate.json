@@ -6445,7 +6445,7 @@
     ],
     [
       "<cl>sHimMeR glOrP<d010>.<d010>.<d010>. cRyStAl sHine!</c>",
-      "<cl>RespLandantE<d010>.<d010>.<d010>. ¡brilAnte criStAl!</c>"
+      "<cl>MagníFico<d010>.<d010>.<d010>. ¡brilAnte cRistAl!</c>"
     ],
     [
       "<cg>1000</c><d010>.<d010>.<d010>. <cy><i050><s260>bRinG</s> <d040><s260>ShiNy!</c></s></i>",
@@ -6453,11 +6453,19 @@
     ],
     [
       "<cy>1000</c><cl><d010>.<d010>.<d010>. gLiSten gLoRp sPaRkle?</c>",
-      "<cy>1000</c><cl><d010>.<d010>.<d010>. ¿No BonItos BriLlItos?</c>"
+      "<cy>1000</c><cl><d010>.<d010>.<d010>. ¿No BonItos BriLliTos?</c>"
     ],
     [
       "<cl>.<d010>.<d010>.<d020>.<d030>.<d050></c> <cy>sHiNY</c><cl>?</c>",
-      "<cl>.<d010>.<d010>.<d020>.<d030>.<d050></c> <cy>¿brIllAntes</c><cl>?</c>"
+      "<cl>.<d010>.<d010>.<d020>.<d030>.<d050></c> <cy>¿bRiLlAnTes</c><cl>?</c>"
+    ],
+    [
+      "<cl>ShINe! <d040>sHiMmer!</c>",
+      "<cl>¡SantAs <d040>BrillAnTinas!</c>"
+    ],
+    [
+      "<cy>YOU!<d040> ShiNy!<d040> sParKLe!</c>",
+      "<cy>¡TÚ!<d040> BonItos<d010>.<d010>.<d010>.<d040> ¡BriLliTos!</c>"
     ]
   ],
   "THE_TOWER": [
