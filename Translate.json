@@ -889,6 +889,10 @@
       "Nombre de Usuario: (Mostrado a otros jugadores)"
     ],
     [
+      "Username:",
+      "Usuario:"
+    ],
+    [
       "Password:",
       "Clave:"
     ],
@@ -5290,6 +5294,30 @@
       "Quieres <cg>comprar</c> este <co>%s</c>"
     ],
     [
+      "Do you want to <cg>buy</c> this <co>Cube</c>",
+      "Quieres <cg>comprar</c> este <co>Cubo</c>"
+    ],
+    [
+      "Do you want to <cg>buy</c> this <co>Wave</c>",
+      "Quieres <cg>comprar</c> esta <co>Ola</c>"
+    ],
+    [
+      "Do you want to <cg>buy</c> this <co>Ball</c>",
+      "Quieres <cg>comprar</c> esta <co>Bola</c>"
+    ],
+    [
+      "Do you want to <cg>buy</c> this <co>UFO</c>",
+      "Quieres <cg>comprar</c> este <co>OVNI</c>"
+    ],
+    [
+      "Do you want to <cg>buy</c> this <co>Spider</c>",
+      "Quieres <cg>comprar</c> esta <co>Aracnida</c>"
+    ],
+    [
+      "Do you want to <cg>buy</c> this <co>Trail</c>",
+      "Quieres <cg>comprar</c> este <co>Rastro</c>"
+    ],
+    [
       "Do you want to <cg>buy</c> this <co>",
       "Quieres <cg>comprar</c> este <co>"
     ],
@@ -5987,7 +6015,7 @@
     ],
     [
       "Hyped",
-      "Subidas"
+      "Flujo"
     ],
     [
       "<cg>Creator Points:</c> %s",
