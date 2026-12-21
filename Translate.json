@@ -5294,8 +5294,24 @@
       "Quieres <cg>comprar</c> este <co>%s</c>"
     ],
     [
+      "Do you want to <cg>buy</c> this <co>",
+      "Quieres <cg>comprar</c> este <co>"
+    ],
+    [
+      "Secondary Color</c>",
+      "Color Secundario</c>"
+    ],
+    [
+      "Main Color</c>",
+      "Color Principal</c>"
+    ],
+    [
       "for <cy>%s</c> %s?",
       "por <cy>%s</c> %s?"
+    ],
+    [
+      "for <cy>%s</c> <cj>Mana Orbs</c>?",
+      "por <cy>%s</c> <cj>Orbes de Mana</c>?"
     ],
     [
       "List ID: <cy>",
