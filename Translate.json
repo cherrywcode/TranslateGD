@@ -544,7 +544,7 @@
     ],
     [
       "Open",
-      "Abrir"
+      "Ir"
     ],
     [
       "Level Stats",
@@ -1266,7 +1266,23 @@
     ],
     [
       "Req",
-      "Pedir"
+      "Mod"
+    ],
+    [
+      "Safe Mode",
+      "Modo Seguro"
+    ],
+    [
+      "Offline Mode",
+      "Sin Linea"
+    ],
+    [
+      "Blocks all communication",
+      "Bloquea toda comunicacion"
+    ],
+    [
+      "Only approved online levels",
+      "Solo niveles en linea aprobados"
     ],
     [
       "Failed. Nothing found.",
@@ -1471,10 +1487,6 @@
     [
       "Buy",
       "Comprar"
-    ],
-    [
-      "Open",
-      "Abrir"
     ],
     [
       "Follow RobTop Games!",
@@ -1846,7 +1858,7 @@
     ],
     [
       "Open",
-      "Abrir"
+      "Ir"
     ],
     [
       "No messages selected.",
@@ -5278,8 +5290,12 @@
       "Puedes <cl>comprar</c> este <cg>%s</c> en la <cy>tienda</c>!"
     ],
     [
-      "Do you want to <cg>buy</c> this <co>%s</c> for <cy>%s</c> %s?",
-      "Quieres <cg>comprar</c> este <co>%s</c> por<cy>%s</c> %s?"
+      "Do you want to <cg>buy</c> this <co>%s</c>",
+      "Quieres <cg>comprar</c> este <co>%s</c>"
+    ],
+    [
+      "for <cy>%s</c> %s?",
+      "por <cy>%s</c> %s?"
     ],
     [
       "List ID: <cy>",
@@ -6050,6 +6066,14 @@
       "Regalo:"
     ],
     [
+      "Parent",
+      "Parental"
+    ],
+    [
+      "Parent",
+      "Parental"
+    ],
+    [
       "There is a <cy>new</c> daily level available.",
       "Hay un <cy>nuevo</c> nivel diario disponible."
     ],
@@ -6550,11 +6574,6 @@
     [
       "<d050>Not like I can stop you.",
       "<d050>No es como si pudiera detenerte."
-    ],
-    [
-      "The",
-      "Secret",
-      "El Secreto"
     ]
   ],
   "SpaceDream": [
