@@ -94,13 +94,7 @@
     ],
     [
       "Electroman Adventures",
-      "Aventuras Electromagneticas",
-      0.8
-    ],
-    [
-      "Electroman Adventures",
-      "Las Flipantes Aventuras Del Hombre Electrico",
-      0.3
+      "Aventuras Electromagneticas"
     ],
     [
       "Clubstep",
@@ -1480,7 +1474,7 @@
       "PROGRESO (%)"
     ],
     [
-      "Intento Progress",
+      "Attempt Progress",
       "Progreso de Intento",
       0.35
     ],
@@ -1499,6 +1493,14 @@
     [
       "Reached",
       "Alcanzado"
+    ],
+    [
+      "Full",
+      "Lleno"
+    ],
+    [
+      "Completed:",
+      "Completados:"
     ],
     [
       "PlayTime:",
