@@ -94,11 +94,13 @@
     ],
     [
       "Electroman Adventures",
-      "Aventuras Electromagneticas"
+      "Aventuras Electromagneticas",
+      0.8
     ],
     [
       "Electroman Adventures",
-      "Las Flipantes Aventuras Del Hombre Electrico"
+      "Las Flipantes Aventuras Del Hombre Electrico",
+      0.5
     ],
     [
       "Clubstep",
@@ -1285,12 +1287,76 @@
       "Sin Linea"
     ],
     [
-      "Blocks all communication",
-      "Bloquea toda comunicacion"
+      "Blocks all communication.",
+      "Bloquea toda comunicacion."
     ],
     [
-      "Only approved online levels",
+      "Only approved online levels.",
       "Solo niveles en linea aprobados"
+    ],
+    [
+      "No online levels or profiles.",
+      "Sin niveles en linea ni perfiles."
+    ],
+    [
+      "Includes Safe Mode.",
+      "Incluye Modo Seguro."
+    ],
+    [
+      "<cy>Offline Mode</c> blocks everything Safe Mode blocks, plus online levels, profiles and leaderboards.",
+      "<cy>Modo Sin Linea</c> bloquea todo lo que bloquea el Modo Seguro, mas los niveles en linea, perfiles y tablas de clasificacion."
+    ],
+    [
+      "<cy>Safe Mode</c> blocks comments, posts, messages, friend requests, user search and uploads. Online levels are limited to <cg>Featured</c>, <cg>Daily</c>, <cg>Weekly</c>, <cg>Events</c>, <cg>Gauntlets</c> and <cg>Map Packs</c>. Social links are hidden. Account privacy is set to block messages, friend requests and comments.",
+      "<cy>Modo Seguro</c> bloquea comentarios, publicaciones, mensajes, solicitudes de amistad, búsqueda de usuarios y cargas. Los niveles en línea están limitados a <cg>Destacados</c>, <cg>Díarios</c>, <cg>Semanal</c>, <cg>Eventos</c>, <cg>Retos</c> y <cg>Paquetes de Mapas</c>. Los enlaces sociales están ocultos. La privacidad de la cuenta está configurada para bloquear mensajes, solicitudes de amistad y comentarios."
+    ],
+    [
+      "Disable\nComments",
+      "Desactivar\nComentarios"
+    ],
+    [
+      "Hides level comments and blocks posting them.",
+      "Oculta los comentarios del nivel y bloquea su publicación."
+    ],
+    [
+      "Disable\nPosts",
+      "Desactivar\nPublicaciones"
+    ],
+    [
+      "Hides account posts and blocks posting them.",
+      "Oculta las publicaciones de la cuenta y bloquea su publicación."
+    ],
+    [
+      "Disable\nMessaging",
+      "Desactivar\nMensajeria"
+    ],
+    [
+      "Blocks messages, group chats and friend requests. Account privacy is set to block them and the comment history is hidden, like Safe Mode.",
+      "Bloquea mensajes, chats de grupo y solicitudes de amistad. La privacidad de la cuenta está configurada para bloquearlos y el historial de comentarios está oculto, como en el Modo Seguro."
+    ],
+    [
+      "Only Curated\nLevels",
+      "Solo Niveles\nCurados"
+    ],
+    [
+      "Limits online levels to <cg>Featured</c>, <cg>Daily</c>, <cg>Weekly</c>, <cg>Events</c>, <cg>Gauntlets</c> and <cg>Map Packs</c>.",
+      "Limita los niveles en línea a <cg>Destacados</c>, <cg>Díarios</c>, <cg>Semanal</c>, <cg>Eventos</c>, <cg>Retos</c> y <cg>Paquetes de Mapas</c>."
+    ],
+    [
+      "Updating privacy settings...",
+      "Actualizando tu privacidad..."
+    ],
+    [
+      "Privacy settings updated!",
+      "Tu privacidad ha sido actualizada!"
+    ],
+    [
+      "Restoring privacy settings...",
+      "Restaurando tu privacidad..."
+    ],
+    [
+      "Privacy settings restored!",
+      "Tu privacidad ha sido restaurada!"
     ],
     [
       "Failed. Nothing found.",
@@ -1307,6 +1373,144 @@
     [
       "FAQ",
       "Preguntas frecuentes"
+    ],
+    [
+      "Summary (All-Time)",
+      "Resumen (Todo el Tiempo)"
+    ],
+    [
+      "Death Distribution",
+      "Distribucion de Muertes",
+      0.325
+    ],
+    [
+      "Death Tracker",
+      "Rastreador de Muertes"
+    ],
+    [
+      "Deaths are grouped into <cy>sessions</c>.",
+      "Las muertes se agrupan en <cy>sesiones</c>."
+    ],
+    [
+      "A new session starts after 30+ minutes away.",
+      "Una nueva sesión comienza después de 30+ minutos."
+    ],
+    [
+      "<cy>Rate</c> shows how deadly a spot is.",
+      "<cy>Valora</c> muestras cuan mortal es un lugar."
+    ],
+    [
+      "<cl>Of the runs that reached it, the percent that died there.</c>",
+      "<cl>De los que llegaron allí, el porcentaje que murieron allí.</c>"
+    ],
+    [
+      "The <cg>100</c> column counts completions.",
+      "La columna <cg>100</c> cuenta las finalizaciones."
+    ],
+    [
+      "<cy>Startpos</c> runs are tracked separately from full runs.",
+      "<cy>Inicialpos</c> se rastrean por separado de las completas."
+    ],
+    [
+      "Practice attempts and runs using cheats are not tracked.",
+      "Los intentos de práctica y los trucos no se rastrean."
+    ],
+    [
+      "Go To Session",
+      "Ir a la Sesion"
+    ],
+    [
+      "Deaths",
+      "Muertes"
+    ],
+    [
+      "Global: You beat",
+      "Global: Has superado",
+      0.4
+    ],
+    [
+      "of players",
+      "de los jugadores",
+      0.375
+    ],
+    [
+      "Completion",
+      "Completado"
+    ],
+    [
+      "Session %i%s%s",
+      "Sesion %i%s%s"
+    ],
+    [
+      "No deaths in this view",
+      "No hay muertes en esta vista"
+    ],
+    [
+      "From %i%%  (%i runs)",
+      "De %i%%  (%i corridas)"
+    ],
+    [
+      "Session %i / %i%s%s",
+      "Sesion %i / %i%s%s"
+    ],
+    [
+      "rate %",
+      "Valorar %"
+    ],
+    [
+      "reached %",
+      "alcanzado %"
+    ],
+    [
+      "Deaths",
+      "Muertes"
+    ],
+    [
+      "Reached",
+      "Alcanzado"
+    ],
+    [
+      "PlayTime:",
+      "Tiempo de Juego:",
+      0.3
+    ],
+    [
+      "Progression",
+      "Progreso"
+    ],
+    [
+      "progress (%)",
+      "Progreso (%)"
+    ],
+    [
+      "Death History",
+      "Historial de Muertes"
+    ],
+    [
+      "Session Best",
+      "Mejor Sesion"
+    ],
+    [
+      "No attempts recorded.",
+      "No hay intentos registrados."
+    ],
+    [
+      "You",
+      "Tu"
+    ],
+    [
+      "World Survival",
+      "Mundo General"
+    ],
+    [
+      "Auto-Scroll To Cluster",
+      "Desplazamiento Automatico\nal Grupo",
+      0.5
+    ],
+    [
+      "Clear Data",
+      "Borrar Datos",
+      0.395
     ],
     [
       "Editor Guide",
