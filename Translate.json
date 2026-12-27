@@ -100,7 +100,7 @@
     [
       "Electroman Adventures",
       "Las Flipantes Aventuras Del Hombre Electrico",
-      0.5
+      0.3
     ],
     [
       "Clubstep",
@@ -1425,13 +1425,11 @@
     ],
     [
       "Global: You beat",
-      "Global: Has superado",
-      0.4
+      "Global: Has superado"
     ],
     [
       "of players",
-      "de los jugadores",
-      0.375
+      "de los jugadores"
     ],
     [
       "Completion",
@@ -1454,6 +1452,39 @@
       "Sesion %i / %i%s%s"
     ],
     [
+      "ATTEMPTS",
+      "INTENTOS"
+    ],
+    [
+      "SESSIONS",
+      "SESIONES"
+    ],
+    [
+      "REACHED %",
+      "ALCANZADO %"
+    ],
+    [
+      "DEATHS",
+      "MUERTES"
+    ],
+    [
+      "RATE %",
+      "VALORACION %"
+    ],
+    [
+      "BEST %",
+      "EL MEJOR %"
+    ],
+    [
+      "PROGRESS (%)",
+      "PROGRESO (%)"
+    ],
+    [
+      "Intento Progress",
+      "Progreso de Intento",
+      0.35
+    ],
+    [
       "rate %",
       "Valorar %"
     ],
@@ -1471,8 +1502,7 @@
     ],
     [
       "PlayTime:",
-      "Tiempo de Juego:",
-      0.3
+      "Tiempo de Juego:"
     ],
     [
       "Progression",
@@ -1487,6 +1517,14 @@
       "Historial de Muertes"
     ],
     [
+      "Death List",
+      "Lista de Muertes"
+    ],
+    [
+      "Death List",
+      "Lista de Muertes"
+    ],
+    [
       "Session Best",
       "Mejor Sesion"
     ],
@@ -1495,17 +1533,38 @@
       "No hay intentos registrados."
     ],
     [
+      "No deaths in this view.",
+      "No hay muertes en esta vista."
+    ],
+    [
+      "No sessions yet.",
+      "Aun no hay sesiones."
+    ],
+    [
+      "No data yet",
+      "Aun no hay datos.",
+      0.35
+    ],
+    [
       "You",
       "Tu"
     ],
     [
       "World Survival",
-      "Mundo General"
+      "Mundo en General"
+    ],
+    [
+      "Attempts:",
+      "Intentos:"
+    ],
+    [
+      "Completion:",
+      "Completado:"
     ],
     [
       "Auto-Scroll To Cluster",
       "Desplazamiento Automatico\nal Grupo",
-      0.5
+      0.4
     ],
     [
       "Clear Data",
